@@ -26,3 +26,12 @@ La referencia `papa/m_2_grave_misterio.wav` es sintética: no imita a ninguna pe
 - Nombrar algo concreto que se pueda ver y dejar una duda sin resolver.
 - El dibujo ya se mueve en el cuadro 0 y muestra lo que dice la voz.
 - No prometer nada que el video no cumpla, ni exagerar los datos.
+
+## Calidad mínima (referencia: `papa2/`, videos/02_papa.mp4)
+- 40-48 s, 25-30 planos, un corte cada 1-2 s; cada plano con movimiento, reacción o chiste visual.
+- Gancho en marcha desde el cuadro 0, un giro a mitad de video y final que engancha con el principio.
+- Voz: 2-3 tomas por frase, elegir con `voz.py`; colas recortadas. Subtítulos de 118 px con palabras clave en color.
+- Efectos propios para cada golpe de la historia, con silencios antes de los remates.
+- Datos comprobados con fuentes; lo dudoso se cuenta como "decían que...".
+- Antes de entregar: hoja de cuadros sin caras tapadas ni cortadas, transcripción correcta, -14 LUFS.
+- Para gastar poco: copiar `papa2/`, cambiar solo guion, escenas, planos y efectos, y no releer el motor entero.
