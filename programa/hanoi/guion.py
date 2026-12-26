@@ -1,0 +1,11 @@
+G=[('hook','hook','¡Esta ciudad pagaba por matar ratas! Y la gente... ¡empezó a criarlas!',None,.22),
+('ciudad','ciudad','Hanói, 1902. Los franceses gobiernan Vietnam, ¡y estrenan alcantarillas modernas!',{'1902':'mil novecientos dos'},.18),
+('hotel','hotel','Pero para las ratas, ¡eso era un hotel de lujo!',None,.22),
+('peste','peste','Y las ratas podían traer algo mucho peor... ¡la peste!',None,.28),
+('caza','caza','Así que mandaron cazadores a las cloacas. En un solo día, ¡mataron más de 20.000!',{'20.000':'veinte mil'},.25),
+('oferta','oferta','Pero no alcanzaba. Entonces le ofrecieron dinero a todo el mundo: ¡un centavo por cada cola de rata!',None,.25),
+('exito','exito','Solo había que entregar la cola. ¡Y llegaron montones!',None,.25),
+('raro','raro','El plan parecía perfecto... Hasta que alguien vio ratas vivas, ¡sin cola!',None,.3),
+('truco','truco','¿Por qué? Porque les cortaban la cola y las soltaban, ¡para que tuvieran más crías!',None,.25),
+('granja','granja','Y en las afueras encontraron algo peor: ¡criaderos de ratas!',None,.3),
+('fin','fin','El gobierno canceló el premio. Moraleja: si pagas por un problema... ¡te van a fabricar más!',None,.7)]
