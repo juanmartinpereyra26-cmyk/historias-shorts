@@ -2,7 +2,7 @@
 # Prepara el programa. Uso: bash instalar.sh [dibujo|voz|todo]. "voz" descarga unos 10 GB.
 set -e; cd "$(dirname "$0")"; Q=${1:-todo}
 if [ $Q != voz ]; then
-  (cd papa && npm ci --silent); for d in camp hanoi; do ln -sfn ../papa/node_modules $d/node_modules; done
+  (cd papa && npm ci --silent); for d in camp hanoi papa2; do ln -sfn ../papa/node_modules $d/node_modules; done
 fi
 if [ $Q != dibujo ]; then
   g(){ [ -s "$2" ] && return; for i in 1 2 3 4 5 6; do curl -sfL -C - -m 900 -o "$2.part" "https://huggingface.co/$1" && { mv "$2.part" "$2"; return; }; sleep 15; done; echo "FALLO $2"; return 1; }

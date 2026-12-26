@@ -1,7 +1,7 @@
 # Cómo se hace un Short
 
 Estilo: personajes 2D cabezones en decorados 3D, subtítulos de una palabra, voz C.
-`hanoi/` es la plantilla más reciente. Para un video nuevo, copia esa carpeta con otro nombre.
+`papa2/` es la plantilla más reciente (voz: `cb/papa2.py`). Para un video nuevo, copia esa carpeta con otro nombre.
 
 1. `bash instalar.sh` (hace falta `ffmpeg`, `uv`, Node y Playwright con Chromium).
 2. **Tema:** `python3 yt/s.py "búsqueda"` lista Shorts por visitas. Verificar los datos con fuentes antes de escribir.
