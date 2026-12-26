@@ -19,3 +19,10 @@ Revisar siempre: encuadres (personajes a ±1 m), rótulos dentro del cuadro, -14
 
 La voz usa Chatterbox (Resemble AI, licencia MIT), que añade una marca de agua inaudible.
 La referencia `papa/m_2_grave_misterio.wav` es sintética: no imita a ninguna persona real.
+
+## Ganchos (primeros 2 segundos)
+- Escribir 3 opciones distintas (dato imposible, pregunta, historia en marcha) y elegir una.
+- Máximo 10 palabras. Nada de saludos ni "hoy te voy a contar".
+- Nombrar algo concreto que se pueda ver y dejar una duda sin resolver.
+- El dibujo ya se mueve en el cuadro 0 y muestra lo que dice la voz.
+- No prometer nada que el video no cumpla, ni exagerar los datos.
