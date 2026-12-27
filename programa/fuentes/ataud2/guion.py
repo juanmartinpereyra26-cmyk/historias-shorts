@@ -5,6 +5,6 @@ G=[('hook','','¿Qué pasaría si te enterraran vivo... en 1829?',{'1829':'mil o
 ('wash','','¡Hasta George Washington! Pidió que esperaran tres días... antes de meterlo en su tumba.',{'George':'yorch','Washington':'uáshinton'},.2),
 ('cuerdas','','Te atan cuerdas en las manos, los pies y la cabeza. Te mueves... ¡y suena la campana!',None,.22),
 ('aire','','El vigilante corre, ¡y te manda aire por un tubo!',None,.25),
-('muertos','','Pero hay un problema: ¡los muertos también se mueven! El cuerpo se hincha, tira de la cuerda...',None,.35),
-('cero','','¿Y cuántos se salvaron? Que se sepa... ¡ni uno!',None,.3),
-('fin','','Así que si escuchas una campana de noche... ¡no caves! Porque...',None,.06)]
+('muertos','','Pero hay un problema: ¡los muertos también se mueven! El cuerpo se hincha, tira de la cuerda... ¡y la campana suena sola!',None,.35),
+('cero','','¿Y cuántos se salvaron con este invento? Que se sepa... ¡ni uno solo!',None,.3),
+('fin','','Así que si una noche pasas por un cementerio y escuchas una campana... ¡no caves! Porque...',None,.06)]
