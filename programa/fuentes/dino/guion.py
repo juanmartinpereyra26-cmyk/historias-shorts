@@ -1,0 +1,12 @@
+G=[('hook','n_hook','¿Qué pasaría si pasaras un día entero con los dinosaurios?',None,.25),
+('viaje','n_viaje','Viajas sesenta y seis millones de años al pasado. Hace calor, y el día dura media hora menos.',None,.22),
+('noche','n_noche','Mejor así... porque no creo que llegues a la noche.',None,.3),
+('tri','n_tri','A la mañana, ves un triceratops. Come plantas, como una vaca... ¡pero pesa como un elefante!',None,.25),
+('rex','n_rex','Al mediodía aparece el tiranosaurio. ¿Te quedas quieto, como en la película? ¡Error!',None,.25),
+('ve','n_ve','Te ve perfecto, te huele de lejos, y su mordida... ¡rompe huesos!',None,.3),
+('vuela','n_vuela','Miras para arriba, y hay un reptil volador... ¡alto como una jirafa!',None,.25),
+('raptor','n_raptor','Y de noche salen los raptores. ¿Con escamas? No... ¡con plumas!',None,.3),
+('estrella','n_estrella','Si sobrevives, vas a ver una estrella nueva. Y cada hora... brilla más.',None,.35),
+('aste','n_aste','Porque no es una estrella. ¡Es un asteroide de diez kilómetros!',None,.3),
+('peor','n_peor','De todos los días posibles... ¡elegiste el último!',None,.3),
+('fin','n_fin','Así que antes de viajar, piénsalo bien...',None,.08)]
