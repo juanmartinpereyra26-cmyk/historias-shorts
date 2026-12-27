@@ -12,6 +12,7 @@ Todas las descripciones terminan con: `#historia #curiosidades #shorts`
 | 31/12 | 09_dino.mp4 | ¿Qué pasaría si pasaras un día con los dinosaurios? 🦖☄️ | Un día en el Cretácico, hace 66 millones de años. |
 | 01/01 | 10_gladiador.mp4 | ¿Qué pasaría si fueras gladiador por un día? ⚔️🏛️ | Comida, fama, árbitro y arena: así vivía un gladiador en Roma. |
 | 02/01 | 12_papas.mp4 | ¿Qué pasaría si vendieras papas fritas en la Edad Media? 🍟🏰 | Londres, año 1300: gremios, castigos y mucha hambre. |
+| 03/01 | 17_napoleon.mp4 | ¿Y si Napoleón nunca hubiera perdido en Rusia? 🇫🇷❄️ | Así podría haber cambiado el mundo... y lo que Napoleón sí nos dejó de verdad. #historia #curiosidades #shorts |
 
 Por qué estos títulos: en el estudio de Shorts en español, "¿Qué pasaría si...?" rinde un 55 % más que el resto.
 Si un formato rinde mal en el canal con varios videos publicados, cambiar el orden o el tema.

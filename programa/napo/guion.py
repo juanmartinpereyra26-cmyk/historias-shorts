@@ -1,0 +1,12 @@
+G=[('hook','k_hook','¿Qué pasaría si Napoleón nunca hubiera perdido en Rusia?',None,.25),
+('real','k_real','En la vida real, entró con más de medio millón de hombres... ¡y volvieron unas decenas de miles!',None,.25),
+('moscu','k_moscu','Tomó Moscú... ¡y la ciudad ardió en llamas! Ahí empezó su caída.',None,.3),
+('giro','k_giro','Pero imagina que el zar se rinde. Ahora casi toda Europa... ¡obedece a un solo hombre!',None,.25),
+('ingla','k_ingla','¿Inglaterra? Aislada. Nadie en el continente puede comprarle nada.',None,.22),
+('alema','k_alema','Alemania quizás nunca se une. Se queda partida... en pequeños reinos.',None,.25),
+('guerra','k_guerra','Y sin esa Alemania... tal vez no hay Primera Guerra Mundial. ¡Ni Segunda!',None,.3),
+('latin','k_latin','¿Y América Latina? El rey de España sería José... ¡el hermano de Napoleón!',None,.25),
+('idioma','k_idioma','Hoy, el idioma del mundo quizás sería el francés. Contestas el celular y dices... ¡bonjour!',None,.3),
+('perdio','k_perdio','Pero lo más loco sí es real. Napoleón perdió... y todavía vives con sus reglas.',None,.25),
+('codigo','k_codigo','Su Código Civil inspiró las leyes de medio mundo. ¡También en América Latina!',None,.3),
+('fin','k_fin','Entonces... ¿de verdad perdió?',None,.08)]
