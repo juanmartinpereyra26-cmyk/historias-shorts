@@ -1,0 +1,12 @@
+G=[('hook','t_hook','¿Qué pasaría si despertaras en el Titanic, una hora antes del choque?',{'titanic':'titánic'},.25),
+('grita','t_grita','Corres a avisar. ¡Un iceberg! Pero todos se ríen... dicen que es insumergible.',{'iceberg':'áisberg'},.25),
+('vigia','t_vigia','Subes con el vigía. ¿Y sus binoculares? Dicen que bajo llave... ¡y la llave quedó en tierra!',None,.28),
+('radio','t_radio','Vas a la radio. Otro barco acaba de avisar que hay hielo... y le contestan: ¡cállate!',None,.3),
+('choca','t_choca','Once y cuarenta. ¡Chocan! Y casi nadie... se despierta.',None,.25),
+('hielo','t_hielo','Algunos pasajeros juegan al fútbol... ¡con pedazos del iceberg!',{'iceberg':'áisberg'},.25),
+('cuenta','t_cuenta','Tú haces la cuenta. Dos mil doscientas personas... y botes para la mitad.',None,.28),
+('bote','t_bote','¡Pero el primer bote sale casi vacío! Tenía lugar para sesenta y cinco... y suben veintiocho.',None,.25),
+('banda','t_banda','¿Por qué? Porque nadie cree que se hunda. ¡Si hasta la banda sigue tocando!',None,.28),
+('agua','t_agua','El agua está a dos grados bajo cero. Aguantarías... unos minutos.',None,.28),
+('salva','t_salva','¿Y cómo te salvas? ¡Fácil! Súbete al primer bote... ese que nadie quería.',None,.25),
+('fin','t_fin','Y no vuelvas a dormirte... porque quizás despiertes...',None,.08)]

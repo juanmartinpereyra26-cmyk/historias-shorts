@@ -1,0 +1,12 @@
+G=[('hook','g_hook','¿Qué pasaría si fueras gladiador en Roma por un día?',None,.25),
+('come','g_come','Te despiertas en la escuela de gladiadores. ¿Desayuno? Nada de carne... ¡cebada con frijoles!',None,.22),
+('panza','g_panza','¿Para qué? Se cree que esa pancita... ¡te protegía de los cortes!',None,.25),
+('fama','g_fama','Eres un esclavo... pero también una estrella. Las chicas escriben tu nombre en las paredes.',None,.22),
+('sudor','g_sudor','Y dicen que hasta vendían tu sudor... ¡como crema de belleza!',None,.3),
+('arena','g_arena','A la tarde, sales a la arena. ¡Cincuenta mil personas gritando!',None,.22),
+('rival','g_rival','Tu rival tiene una red y un tridente. Tú... un casco con dos agujeritos.',None,.25),
+('juez','g_juez','¡Pero hay un árbitro! Porque no siempre era a muerte... entrenarte salía carísimo.',None,.25),
+('pierde','g_pierde','Igual, te atrapa. Levantas un dedo, te rindes... y el público decide.',None,.3),
+('vive','g_vive','¡Te salvas! Y un día te dan una espada de madera. Significa... que eres libre.',None,.25),
+('flama','g_flama','Dicen que Flamma la ganó cuatro veces. ¡Y las cuatro... volvió a pelear!',{'flamma':'flama'},.3),
+('fin','g_fin','¿Y tú? Piensa bien...',None,.08)]

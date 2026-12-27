@@ -1,0 +1,12 @@
+G=[('hook','f_hook','¿Qué pasaría si fueras el abogado... de un papa muerto?',None,.2),
+('quien','f_quien','Roma, año 897. El muerto es Formoso. Y el que lo acusa, ¡es el papa nuevo: Esteban sexto!',{'897':'ochocientos noventa y siete'},.2),
+('juicio','f_juicio','Lo visten de papa, lo sientan en un trono, ¡y empieza el juicio!',None,.22),
+('grito','f_grito','Esteban le grita: ¿por qué lo hiciste? Y el muerto... nada.',None,.4),
+('diacono','f_diacono','Entonces te señalan a ti. Eres un simple diácono, ¡y te toca contestar por el cadáver!',None,.25),
+('crimen','f_crimen','¿Su crimen? Haber sido obispo de otra ciudad antes de ser papa.',None,.2),
+('mismo','f_mismo','¿Lo peor? ¡Esteban había hecho lo mismo!',None,.3),
+('culpable','f_culpable','Haces lo que puedes, pero... ¡culpable!',None,.25),
+('castigo','f_castigo','Le cortan los tres dedos con los que bendecía, ¡y lo tiran al río!',None,.25),
+('rio','f_rio','Pero el río lo devuelve. Y la gente dice... ¡que hace milagros!',None,.22),
+('caida','f_caida','Roma explota de rabia. Esteban termina en la cárcel, ¡y ahí lo estrangulan!',None,.3),
+('fin','f_fin','A tu cliente lo entierran con honores. Y la Iglesia prohíbe juzgar a los muertos. Así que tranquilo... Pero dime...',None,.06)]

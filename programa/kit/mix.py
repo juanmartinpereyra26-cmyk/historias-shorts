@@ -1,7 +1,7 @@
 import numpy as np,soundfile as sf,json
 from scipy.signal import resample_poly,butter,sosfilt,fftconvolve
 sr=44100;TL=json.load(open('tl.json'));S={x['id']:x['s'] for x in TL};D={x['id']:x['e']-x['s'] for x in TL};N=int(TL[-1]['e']*sr)
-v,_=sf.read('voz.wav');v=resample_poly(v,147,80)[:N];v=np.pad(v,(0,N-len(v)));rs=np.random.default_rng(5);m=np.zeros(N);fx=np.zeros(N)
+v,vs=sf.read('voz.wav');gg=np.gcd(vs,sr);v=resample_poly(v,sr//gg,vs//gg)[:N];v=np.pad(v,(0,N-len(v)));rs=np.random.default_rng(5);m=np.zeros(N);fx=np.zeros(N)
 def add(b,t,a,g):
     i=int(t*sr)
     if 0<=i<N:a=a[:N-i];b[i:i+len(a)]+=a*g
