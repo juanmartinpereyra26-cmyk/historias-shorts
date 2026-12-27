@@ -2,7 +2,7 @@ G=[('hook', '', '¿Qué pasaría si fueras a la guerra contra 20.000 pájaros...
 ('invade', '', 'Australia, 1932. Veinte mil emús invaden los campos de trigo, ¡y se comen todo!', {'1932': 'mil novecientos treinta y dos'}, 0.2),
 ('piden', '', 'Los granjeros piden ametralladoras. ¡Y el gobierno se las manda!', None, 0.22),
 ('mayor', '', 'Y te mandan a ti, el mayor Meredith, con dos ametralladoras... ¡y diez mil balas!', {'Meredith': 'mérediz'}, 0.22),
-('trampa', '', 'Les tiendes una trampa a mil emús juntos. Apuntan, disparan... ¡y se traba el arma!', None, 0.35),
+('trampa', '', 'Preparas una trampa... ¡para más de mil emús! Apuntan, disparan... ¡y se traba el arma!', None, 0.35),
 ('vigia', '', 'Los emús aprenden. Se dividen en grupos, y cada grupo tiene... ¡un vigía!', None, 0.22),
 ('camion', '', 'Entonces subes la ametralladora a un camión. ¡Pero los emús corren más rápido!', None, 0.25),
 ('tanques', '', 'No lo puedes creer: les das, pero aguantan las balas... ¡como tanques!', None, 0.25),
