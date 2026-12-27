@@ -12,10 +12,9 @@ Todas las descripciones terminan con: `#historia #curiosidades #shorts`
 | 31/12 | 08_titanic.mp4 | ¿Qué pasaría si despertaras en el Titanic? 🚢🧊 | Una hora antes del choque: la llave olvidada, el aviso ignorado y los botes medio vacíos. |
 | 01/01 | 09_dino.mp4 | ¿Qué pasaría si pasaras un día con los dinosaurios? 🦖☄️ | Un día en el Cretácico, hace 66 millones de años. |
 | 02/01 | 10_gladiador.mp4 | ¿Qué pasaría si fueras gladiador por un día? ⚔️🏛️ | Comida, fama, árbitro y arena: así vivía un gladiador en Roma. |
-| 03/01 | 12_papas.mp4 | ¿Qué pasaría si vendieras papas fritas en la Edad Media? 🍟🏰 | Londres, año 1300: gremios, castigos y mucha hambre. |
 
 Por qué estos títulos: en el estudio de Shorts en español, "¿Qué pasaría si...?" rinde un 55 % más que el resto.
 Si un formato rinde mal en el canal con varios videos publicados, cambiar el orden o el tema.
 16_corea.mp4: lo programó el usuario a mano para el 27/12 16:30. No volver a subirlo.
 18_seal.mp4: fuera del calendario por pedido del usuario (27/12); lo sube a mano. No subirlo.
-Descartados por el usuario el 27/12 (no rehacer ni subir): pájaros, Torre Eiffel, ola de caramelo, cerebro de Einstein, baile, balde. Los temas nuevos los elige el usuario.
+Descartados por el usuario el 27/12 (no rehacer ni subir): pájaros, Torre Eiffel, ola de caramelo, cerebro de Einstein, baile, balde, papas fritas en la Edad Media. Los temas nuevos los elige el usuario.
