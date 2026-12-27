@@ -1,6 +1,6 @@
 G=[('hook', '', '¿Qué pasaría si empezaras a bailar... y no pudieras parar?', None, 0.22),
 ('ano', '', 'Estrasburgo, 1518. No hay música. ¡Y tampoco hay ninguna fiesta!', {'1518': 'mil quinientos dieciocho'}, 0.22),
-('dias', '', 'Bailas días enteros. Con los pies lastimados... ¡y sigues!', None, 0.25),
+('dias', '', '¡Bailas días enteros! Con los pies lastimados... ¡y sigues!', None, 0.25),
 ('contagio', '', 'Y lo peor: ¡es contagioso! En una semana, ya bailan más de treinta.', None, 0.22),
 ('cientos', '', 'En un mes... ¡casi cuatrocientos!', None, 0.25),
 ('medicos', '', 'Los médicos dicen: tienen la sangre caliente. ¿Y la cura? ¡Que bailen más!', None, 0.25),
