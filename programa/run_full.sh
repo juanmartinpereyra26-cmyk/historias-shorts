@@ -1,7 +1,7 @@
 #!/bin/bash
 # run_full.sh carpeta : pausa las voces propias, mezcla, renderiza, arma salida.mp4 y las reanuda
 cd /tmp/claude-0/s/179303607406/scratchpad/$1
-V=$(pgrep -f "cola.py"); [ -n "$V" ] && kill -STOP $V
+V=$(pgrep -f "cola.py|cont.py"); [ -n "$V" ] && kill -STOP $V
 trap '[ -n "$V" ] && kill -CONT $V' EXIT
 rm -f salida.mp4 p[0-3].mp4
 python3 ../kit/gen.py && python3 ../kit/mix.py && node r.js full > full.log 2>&1 && ../kit/master.sh && ffmpeg -v error -y -f concat -i l.txt -i master.wav -c:v copy -ar 48000 -c:a aac -b:a 224k -shortest -movflags +faststart salida.mp4
