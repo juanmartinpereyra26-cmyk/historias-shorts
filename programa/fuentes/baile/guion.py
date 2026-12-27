@@ -1,0 +1,12 @@
+G=[('hook','b_hook','Esta mujer empezó a bailar... ¡y no pudo parar!',None,.22),
+('ano','b_ano','Estrasburgo, 1518. No había música. ¡Y no estaba festejando nada!',{'1518':'mil quinientos dieciocho'},.22),
+('dias','b_dias','Bailó días enteros. Con los pies lastimados... ¡y seguía!',None,.25),
+('contagio','b_contagio','Y lo peor: ¡era contagioso! En una semana, ya bailaban más de treinta.',None,.22),
+('cientos','b_cientos','En un mes... ¡casi cuatrocientos!',None,.25),
+('medicos','b_medicos','Los médicos dijeron: tienen la sangre caliente. ¿Y la cura? ¡Que bailen más!',None,.25),
+('musicos','b_musicos','La ciudad les armó un escenario... ¡y hasta les puso músicos!',None,.3),
+('peor','b_peor','Fue un desastre. Con la música... ¡se sumó más gente!',None,.25),
+('caen','b_caen','Algunos se desplomaban. Dicen que varios bailaron... ¡hasta morir!',None,.35),
+('santo','b_santo','Entonces prohibieron la música, y los llevaron en carretas a rezarle a un santo.',None,.22),
+('final','b_final','Y de a poco... pararon. ¿Por qué pasó? ¡Todavía nadie lo sabe!',None,.3),
+('fin','b_fin','Y todo empezó un día cualquiera, porque...',None,.06)]

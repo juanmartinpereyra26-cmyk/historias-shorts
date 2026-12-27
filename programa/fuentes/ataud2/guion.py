@@ -1,0 +1,10 @@
+G=[('hook','a_hook','Esta campana suena... ¡desde adentro de una tumba!',None,.18),
+('muerto','a_muerto','Y el que tira de la cuerda... ¡está muerto!',None,.3),
+('invento','a_invento','En 1829, un médico alemán inventó un ataúd... ¡con alarma!',{'1829':'mil ochocientos veintinueve'},.2),
+('panico','a_panico','La gente tenía pánico... ¡de que la enterraran viva!',None,.2),
+('wash','a_wash','¡Hasta George Washington! Pidió que esperaran días... antes de meterlo en su tumba.',{'George':'yorch','Washington':'uáshinton'},.2),
+('cuerdas','a_cuerdas','Te ataban cuerdas en las manos, los pies y la cabeza. Te movías... ¡y sonaba la campana!',None,.22),
+('aire','a_aire','El vigilante corría, ¡y te mandaba aire por un tubo!',None,.25),
+('muertos','a_muertos','Pero había un problema: ¡los muertos también se mueven! El cuerpo se hincha, tira de la cuerda...',None,.35),
+('cero','a_cero','¿Cuántos se salvaron? Que se sepa... ¡ni uno!',None,.3),
+('fin','a_fin','Así que si la escuchas de noche... ¡no caves! Porque...',None,.06)]

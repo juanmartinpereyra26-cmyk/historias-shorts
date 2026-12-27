@@ -1,0 +1,12 @@
+G=[('hook','t_hook','Este hombre vendió la Torre Eiffel... ¡y no era suya!',{'Eiffel':'eifel'},.22),
+('ano','t_ano','París, 1925. La torre está oxidada, y arreglarla cuesta una fortuna.',{'1925':'mil novecientos veinticinco'},.22),
+('idea','t_idea','Víctor Lustig lo lee en el diario... ¡y se le ocurre una locura!',{'Lustig':'lústig'},.22),
+('papeles','t_papeles','Falsifica papeles, se hace pasar por funcionario, ¡y cita a los chatarreros más ricos!',None,.22),
+('secreto','t_secreto','Les dice: vamos a tirar la torre abajo. Son siete mil toneladas de hierro. ¡Pero es un secreto!',None,.25),
+('poisson','t_poisson','Uno muerde el anzuelo: el señor Poisson. En francés, ¡pescado!',{'Poisson':'puasón'},.3),
+('coima','t_coima','Pero el pescado duda. ¿Y qué hace Lustig? ¡Le pide una coima!',{'Lustig':'lústig'},.3),
+('cree','t_cree','Y ahí el otro piensa: si es corrupto... ¡entonces es del gobierno de verdad!',None,.25),
+('escapa','t_escapa','Paga una fortuna. Y Lustig se escapa a Austria... ¡con una valija llena de plata!',{'Lustig':'lústig'},.25),
+('verguenza','t_verguenza','¿La policía? Nunca se enteró. ¡Al pobre hombre le dio vergüenza contarlo!',None,.3),
+('otra','t_otra','¿Y qué hizo Lustig entonces? Volvió a París... ¡y la vendió otra vez!',{'Lustig':'lústig'},.3),
+('fin','t_fin','Así que si te ofrecen un negocio increíble, desconfía. Porque...',None,.06)]

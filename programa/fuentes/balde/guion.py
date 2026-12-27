@@ -1,0 +1,12 @@
+G=[('hook','d_hook','¡Dos ciudades fueron a la guerra por un balde!',None,.22),
+('ano','d_ano','Italia, 1325. Módena y Bolonia se odian a muerte.',{'1325':'mil trescientos veinticinco'},.22),
+('roban','d_roban','Cuenta la leyenda que unos soldados de Módena se metieron en Bolonia... ¡y robaron un balde!',None,.25),
+('pozo','d_pozo','Un balde de madera. ¡El del pozo del pueblo!',None,.25),
+('devuelvan','d_devuelvan','Bolonia, furiosa: ¡devuélvanlo! Y Módena contestó... ¡que no!',None,.25),
+('ejercito','d_ejercito','Entonces Bolonia juntó un ejército enorme: ¡treinta y dos mil hombres!',None,.22),
+('siete','d_siete','¿Y Módena? Tenía siete mil. ¡Casi cinco contra uno!',None,.3),
+('batalla','d_batalla','Se encuentran al atardecer. Módena ataca... ¡y los otros salen corriendo!',None,.25),
+('puertas','d_puertas','Los persiguieron hasta las puertas de Bolonia. ¡Y se burlaron en su cara!',None,.25),
+('muertos','d_muertos','Dos mil muertos. ¿Y el balde? ¡Se lo quedaron!',None,.3),
+('verdad','d_verdad','Los historiadores creen que lo robaron después de ganar... ¡como trofeo!',None,.25),
+('fin','d_fin','Pasaron setecientos años, y Módena todavía lo guarda. ¡Nunca lo devolvieron! Por eso...',None,.06)]

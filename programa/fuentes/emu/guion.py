@@ -1,0 +1,10 @@
+G=[('hook','e_hook','¡Australia mandó al ejército contra unos pájaros... y perdió!',None,.22),
+('invade','e_invade','1932. Veinte mil emús invaden los campos de trigo, ¡y se comen todo!',{'1932':'mil novecientos treinta y dos'},.2),
+('piden','e_piden','Los granjeros piden ametralladoras. ¡Y el gobierno se las manda!',None,.22),
+('mayor','e_mayor','Llega el mayor Meredith, con dos ametralladoras... ¡y diez mil balas!',{'Meredith':'mérediz'},.22),
+('trampa','e_trampa','Les tienden una trampa a mil emús juntos. Apuntan, disparan... ¡y se traba el arma!',None,.35),
+('vigia','e_vigia','Los emús aprenden. Se dividen en grupos, y cada grupo tiene... ¡un vigía!',None,.22),
+('camion','e_camion','Entonces suben la ametralladora a un camión. ¡Pero los emús corren más rápido!',None,.25),
+('tanques','e_tanques','El mayor no lo podía creer: decía que aguantaban las balas... ¡como tanques!',None,.25),
+('retira','e_retira','A la semana, el ejército se retira. Miles de balas... ¡y casi todos los emús seguían ahí!',None,.3),
+('fin','e_fin','¿Y sabes qué animal está en el escudo de Australia? ¡El emú! Porque una vez...',None,.06)]

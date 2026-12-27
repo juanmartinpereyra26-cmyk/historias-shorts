@@ -1,0 +1,12 @@
+G=[('hook','m_hook','¡Una ola de caramelo destruyó una ciudad!',None,.22),
+('ano','m_ano','Boston, 1919. En pleno barrio había un tanque gigante, lleno de melaza.',{'1919':'mil novecientos diecinueve'},.22),
+('pierde','m_pierde','El tanque perdía por todos lados. ¡Los chicos juntaban melaza en baldes!',None,.22),
+('pintura','m_pintura','¿Y qué hizo la empresa? ¿Lo arregló? No... ¡lo pintó de marrón, para que no se notara!',None,.35),
+('explota','m_explota','El quince de enero, al mediodía... ¡el tanque reventó!',None,.3),
+('ola','m_ola','Salió una ola de casi ocho metros, ¡a más de cincuenta kilómetros por hora!',None,.22),
+('rompe','m_rompe','Arrancó casas, aplastó carros... ¡y dobló las vías del tren!',None,.25),
+('pegados','m_pegados','Y lo peor vino después: cuanto más te movías... ¡más te hundías!',None,.3),
+('muertos','m_muertos','Murieron veintiuna personas. Y hubo ciento cincuenta heridos.',None,.3),
+('puerto','m_puerto','Para limpiar usaron agua de mar. El puerto quedó marrón... ¡durante meses!',None,.22),
+('olor','m_olor','Y dicen que, décadas después, en los días de calor... ¡todavía se sentía el olor!',None,.25),
+('fin','m_fin','Así que si algún día hueles algo dulce... ¡corre! Porque una vez...',None,.06)]

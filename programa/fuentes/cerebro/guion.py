@@ -1,0 +1,12 @@
+G=[('hook','c_hook','¡Este médico se robó el cerebro de Einstein!',{'Einstein':'ainstain'},.22),
+('muere','c_muere','1955. Muere Albert Einstein, y pide una sola cosa: ¡que lo cremen!',{'1955':'mil novecientos cincuenta y cinco','Einstein':'ainstain'},.25),
+('harvey','c_harvey','Pero el doctor Harvey, el que hizo la autopsia, le abre la cabeza... ¡y se lo lleva!',{'Harvey':'járvi'},.25),
+('permiso','c_permiso','Sin permiso. ¡Sin decirle nada a la familia!',None,.25),
+('corta','c_corta','Lo corta en doscientos cuarenta pedacitos... ¡y los mete en frascos!',None,.25),
+('echan','c_echan','Quería descubrir el secreto del genio. Pero perdió su trabajo... ¡y se quedó con el cerebro!',None,.25),
+('caja','c_caja','Años después, un periodista lo encuentra. ¿Dónde estaba el cerebro? ¡En una caja de sidra!',None,.35),
+('auto','c_auto','Ya de viejo, cruzó Estados Unidos en auto... ¡con Einstein en el baúl!',{'Einstein':'ainstain'},.25),
+('nieta','c_nieta','Iba a ver a la nieta. Y cuando se fue de su casa... ¡se olvidó el cerebro ahí!',None,.3),
+('secreto','c_secreto','¿Y encontraron el secreto del genio? Cuarenta años cortando y mirando... ¡y nadie está seguro!',None,.3),
+('ojos','c_ojos','Ah, y no fue lo único que le sacaron. ¡Otro médico se quedó con los ojos!',None,.3),
+('fin','c_fin','Así que cuida tu cabeza. Porque...',None,.06)]
