@@ -1,0 +1,12 @@
+G=[('hook','k_hook','¿Qué pasaría si vivieras en Corea del Norte por un día?',None,.25),
+('radio','k_radio','Cinco de la mañana. Te despierta un parlante en la pared... ¡con propaganda!',None,.22),
+('visita','k_visita','Es obligatorio. Y un inspector va casa por casa... ¡a revisar que funcione!',None,.25),
+('celu','k_celu','¿Miras el celular? No hay internet. Solo una red... hecha por el gobierno.',None,.22),
+('titere','k_titere','Escribes: Corea del Sur... ¡y el teléfono lo cambia solo! Ahora dice: estado títere.',None,.25),
+('foto','k_foto','Y cada cinco minutos, saca una captura de tu pantalla. A escondidas...',None,.3),
+('abuela','k_abuela','¿Quieres visitar a tu abuela en otra provincia? ¡Necesitas un permiso!',None,.22),
+('sangre','k_sangre','¿Y tu trabajo? Puede depender... de lo que hizo tu bisabuelo.',None,.25),
+('voto','k_voto','¡Día de elecciones! Hay un solo candidato. ¿Quieres decir que no? Táchalo... delante de los funcionarios.',None,.3),
+('usb','k_usb','De noche, un amigo te pasa una novela surcoreana. Según la ONU, compartirla... puede costarte la vida.',None,.3),
+('otra','k_otra','Apagas la luz. Y a las cinco en punto... ¡el parlante, otra vez!',None,.25),
+('fin','k_fin','¿Y tú? Piensa bien...',None,.08)]
