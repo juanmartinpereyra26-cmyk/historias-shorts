@@ -13,6 +13,7 @@ Todas las descripciones terminan con: `#historia #curiosidades #shorts`
 | 01/01 | 10_gladiador.mp4 | ¿Qué pasaría si fueras gladiador por un día? ⚔️🏛️ | Comida, fama, árbitro y arena: así vivía un gladiador en Roma. |
 | 02/01 | 12_papas.mp4 | ¿Qué pasaría si vendieras papas fritas en la Edad Media? 🍟🏰 | Londres, año 1300: gremios, castigos y mucha hambre. |
 | 03/01 | 17_napoleon.mp4 | ¿Y si Napoleón nunca hubiera perdido en Rusia? 🇫🇷❄️ | Así podría haber cambiado el mundo... y lo que Napoleón sí nos dejó de verdad. #historia #curiosidades #shorts |
+| 04/01 | 18_seal.mp4 | ¿Qué pasaría si entrenaras con los Navy SEAL por un día? 🌊🔔 | Agua helada, casi sin dormir y una campana para rendirse: así es la Semana Infernal. #historia #curiosidades #shorts |
 
 Por qué estos títulos: en el estudio de Shorts en español, "¿Qué pasaría si...?" rinde un 55 % más que el resto.
 Si un formato rinde mal en el canal con varios videos publicados, cambiar el orden o el tema.
