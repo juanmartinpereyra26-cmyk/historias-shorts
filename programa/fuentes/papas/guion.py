@@ -2,7 +2,7 @@ G=[('hook','p_hook','¿Qué pasaría si vendieras papas fritas en la Edad Media?
 ('ano','p_ano','Londres, año 1300. Abres tu puesto... y nadie entiende qué vendes.',{'1300':'mil trescientos'},.25),
 ('papa','p_papa','Porque en Europa no hay papas. ¡Faltan más de doscientos años para que lleguen de América!',None,.25),
 ('prueba','p_prueba','Pero uno prueba una... ¡y todos se vuelven locos!',None,.25),
-('dulces','p_dulces','¿Y si también vendes caramelos? ¡Te haces rico! El azúcar es tan cara, que la venden como remedio.',None,.25),
+('dulces','p_dulces','¿Y si también vendes caramelos? ¡Te haces rico! El azúcar es tan cara... ¡que la venden como remedio!',None,.25),
 ('gremio','p_gremio','Pero entonces aparece el gremio. Sin su permiso... ¡aquí no vende nadie!',None,.25),
 ('ley','p_ley','Y hay una ley peor. Al panadero que vende pan con menos peso... ¡lo arrastran por la calle, con el pan colgado del cuello!',None,.3),
 ('bolsa','p_bolsa','Y ahora mira tu bolsa de papas... ¡La mitad es aire!',None,.4),
