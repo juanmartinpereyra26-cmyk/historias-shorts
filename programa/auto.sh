@@ -4,6 +4,7 @@ S=/tmp/claude-0/s/179303607406/scratchpad; cd $S
 while pgrep -f "run_full.sh papa2" >/dev/null; do sleep 3; done
 nohup voz/env/bin/python voz/cola.py >> voz/cola.log 2>&1 &
 for d in "$@"; do
+  grep -q "^LISTO $d .*Peak" auto.log && continue  # ya LISTO
   until ls $S/$d/pas/*-fin_0.wav >/dev/null 2>&1; do sleep 5; done
   cd $S/$d; C=$(pgrep -f cola.py); kill -STOP $C
   ../cbv/bin/python ../kit/voz2.py 2>/dev/null > voz.log
