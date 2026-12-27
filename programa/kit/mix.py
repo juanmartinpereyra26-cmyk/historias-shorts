@@ -69,7 +69,9 @@ def roll(d):
 def boom():t=T(1.1);return np.exp(-t*4.5)*np.sin(6.283*(44*t+4*(1-np.exp(-t*22))))+noise(1.1,60,500)*np.exp(-t*14)
 def horn(ns,d=.7):
     t=T(d);return sum(sosfilt(butter(1,1800,fs=sr,output='sos'),2*((hz(n)*t)%1)-1) for n in ns)/len(ns)*np.minimum(1,t/.02)*np.exp(-t*3.2)
-exec(C[1])
+_g=(v,m,fx,S,D,N,T,sr);exec(C[1]);v,m,fx,S,D,N,T,sr=_g
+assert abs(fx).max()<12 and abs(m).max()<12,("SONIDO DESBOCADO",abs(fx).max(),abs(m).max())
 ir=noise(1.1,200,5000)*np.exp(-T(1.1)*5);ir/=np.sqrt((ir**2).sum());wet=fftconvolve(m*.5+fx*.5,ir)[:N]
 env=sosfilt(butter(1,5,fs=sr,output='sos'),np.abs(v));duck=1-.55*np.clip(env/.08,0,1);f=np.ones(N);f[-int(.12*sr):]=np.linspace(1,0,int(.12*sr))
 o=np.tanh((v*.95+(m+wet*.35)*duck*.42*f+fx*.52*(1-.45*np.clip(env/.08,0,1)))*1.05);sf.write('mix.wav',np.stack([o,o],1)/max(1,abs(o).max()),sr)
+_p=np.abs(o).mean();assert _p<.25,('MEZCLA SATURADA',_p)
