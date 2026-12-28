@@ -18,3 +18,4 @@ r("limb(sh,e,m,17,c.robe);","if(c.bx)return brazo(c,s,sh,e,top,o);limb(sh,e,m,17
 r("const B=new Path2D();","if(c.bx)torso(c,by,top,lean,SW);else{const B=new Path2D();")
 r("g.restore();st(9,B);","g.restore();st(9,B)}")
 open('escenas.js','w').write(h+m)
+s=open('escenas.js').read();open('escenas.js','w').write("import {RoomEnvironment} from 'three/examples/jsm/environments/RoomEnvironment.js';\n"+s)
