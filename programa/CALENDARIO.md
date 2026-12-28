@@ -19,7 +19,7 @@ Si un formato rinde mal en el canal con varios videos publicados, cambiar el ord
 18_seal.mp4: fuera del calendario por pedido del usuario (27/12); lo sube a mano. No subirlo.
 Descartados por el usuario el 27/12 (no rehacer ni subir): pájaros, Torre Eiffel, ola de caramelo, cerebro de Einstein, baile, balde, papas fritas en la Edad Media. Los temas nuevos los elige el usuario.
 
-## Listo, sin fecha (falta el OK para publicarlo)
+## Ya subido por el usuario el 28/12 (no volver a subir)
 
 **30_tyson.mp4**
 - Título: ¿Qué pasaría si pelearas contra Mike Tyson? 🥊
