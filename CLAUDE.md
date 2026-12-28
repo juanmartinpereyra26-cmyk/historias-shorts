@@ -21,6 +21,7 @@ Repositorio **público**: nunca escribir acá nombres, correos, claves ni datos 
 - Dinosaurios (01/01) y gladiador (02/01) tienen una voz anterior; se ofreció rehacerla. Sin respuesta, van como están.
 - Terminados y **esperando OK**: 19_hiroshima, 20_dinosaurios, 21_alcatraz, 22_chernobil, 23_pompeya, 24_peste, 25_trincheras, 26_apolo13, 27_everest.
 - Propuesta sin responder: Hiroshima 03/01, Alcatraz 04/01, Chernóbil 05/01, `20_dinosaurios` 06/01.
+- 29_titanic_historia (el espectador es el protagonista y se cruza con Jack y Rose de fondo): **esperando OK**; podría reemplazar a `08_titanic` el 31/12, sin confirmar. Está solo en la rama de trabajo, no en main. 28_titanic_pelicula es la versión anterior: no le gustó el enfoque. Prefiere historias propias con guiños y datos curiosos.
 - Producción en pausa hasta que vea esos nueve. Próximo tema posible: el Día D.
 - En el canal hay un video viejo del papa, privado y con fecha 27/12/2027: no borrarlo sin confirmación.
 - Visitas el 28/12: Muro 1.226, ratas 1.183, Navy SEAL 1.095 en unas 13 h, Corea 18. Si Corea sigue quieto, proponer otro título.
@@ -32,4 +33,8 @@ Conector Windsor (YouTube, cuenta 271169), `youtube_upload_video` con la URL de 
 La subida diaria (12:26 UTC, con informe por correo) y las tendencias (lunes 17:41 de Argentina) corren en el **chat original**. No crear otras iguales sin apagar antes las viejas: se subiría dos veces. El destinatario del informe está en el texto de esas tareas (`list_triggers`); en Gmail, leer solo los hilos "Informe del canal".
 
 ## Gastar menos
-Respuestas y salidas cortas, sin subagentes, no releer el motor. Chat nuevo cada tanto. Ponytail (`DietrichGebert/ponytail`), Graphify (`graphifyy`) y viral-hooks no vienen instalados en un chat nuevo: ofrecer reinstalarlos.
+Respuestas y salidas cortas, sin subagentes, no releer el motor. Chat nuevo cada tanto. viral-hooks no viene instalado en un chat nuevo: ofrecer reinstalarlo.
+
+**Ponytail: usarlo siempre** (pedido del usuario): el cambio más chico que resuelva todo, sin bajar la calidad del video. Si falta: `claude plugin marketplace add DietrichGebert/ponytail && claude plugin install ponytail@ponytail`.
+
+**Graphify: usarlo en cada tarea** (pedido del usuario). Si falta: `uv tool install graphifyy && graphify install`. Al empezar, `graphify update .` (sin costo) y buscar con `graphify query "..."` o `graphify explain "..."` antes de abrir archivos. `graphify-out/` no se sube al repositorio.
