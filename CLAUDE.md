@@ -9,6 +9,7 @@ Repositorio **público**: nunca escribir acá nombres, correos, claves ni datos 
 
 ## Reglas fijas
 - Un video por día a las 17:00 de Argentina (20:00 UTC). Solo YouTube, sin TikTok. No cambiar el nombre del canal.
+- **De programar y subir los videos se encarga el usuario** (pedido del 28/12/2026): entregar el mp4 por el chat y no subir, no programar ni volver a preguntar por fechas.
 - **No programar ni publicar un video nuevo sin su OK explícito.** "Seguí" significa seguir produciendo, no publicar.
 - Estilo: personajes 2D cabezones en decorados 3D, 45-60 s, segunda persona. No usar videomotion.
 - La voz es clave: siempre la de `16_corea.mp4` (receta en el README). La calidad no baja nunca.
