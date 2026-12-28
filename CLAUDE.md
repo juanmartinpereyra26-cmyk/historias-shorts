@@ -33,4 +33,6 @@ Conector Windsor (YouTube, cuenta 271169), `youtube_upload_video` con la URL de 
 La subida diaria (12:26 UTC, con informe por correo) y las tendencias (lunes 17:41 de Argentina) corren en el **chat original**. No crear otras iguales sin apagar antes las viejas: se subiría dos veces. El destinatario del informe está en el texto de esas tareas (`list_triggers`); en Gmail, leer solo los hilos "Informe del canal".
 
 ## Gastar menos
-Respuestas y salidas cortas, sin subagentes, no releer el motor. Chat nuevo cada tanto. Ponytail (`DietrichGebert/ponytail`), Graphify (`graphifyy`) y viral-hooks no vienen instalados en un chat nuevo: ofrecer reinstalarlos.
+Respuestas y salidas cortas, sin subagentes, no releer el motor. Chat nuevo cada tanto. Ponytail (`DietrichGebert/ponytail`) y viral-hooks no vienen instalados en un chat nuevo: ofrecer reinstalarlos.
+
+**Graphify: usarlo en cada tarea** (pedido del usuario). Si falta: `uv tool install graphifyy && graphify install`. Al empezar, `graphify update .` (sin costo) y buscar con `graphify query "..."` o `graphify explain "..."` antes de abrir archivos. `graphify-out/` no se sube al repositorio.
