@@ -11,7 +11,7 @@ Repositorio **público**: nunca escribir acá nombres, correos, claves ni datos 
 - Un video por día a las 17:00 de Argentina (20:00 UTC). Solo YouTube, sin TikTok. No cambiar el nombre del canal.
 - **No programar ni publicar un video nuevo sin su OK explícito.** "Seguí" significa seguir produciendo, no publicar.
 - Estilo: personajes 2D cabezones en decorados 3D, 45-60 s, segunda persona. No usar videomotion.
-- La voz es clave: siempre la de `16_corea.mp4` (receta en el README). La calidad no baja nunca; referencia: `18_seal.mp4`.
+- La voz es clave: siempre la de `16_corea.mp4` (receta en el README). La calidad no baja nunca; modelo a igualar: `30_tyson.mp4` ("La receta de Tyson" en el README).
 - Lo más importante es el gancho de los primeros 2 segundos. Temas de historia interesantes, con datos comprobados en fuentes.
 - No pagar nada, no responder comentarios y no pedir claves por el chat.
 - Descartados, no rehacer ni subir: pájaros, Torre Eiffel, ola de caramelo, cerebro de Einstein, baile, balde, papas fritas. `05_ballenas.mp4` era una prueba: nunca se publica. `02_papa.mp4` tampoco (va `02_papa_historia.mp4`).
@@ -19,10 +19,10 @@ Repositorio **público**: nunca escribir acá nombres, correos, claves ni datos 
 ## Estado al 28/12/2026 (verificar con datos en vivo)
 - Publicados: Muro, ratas, Corea y Navy SEAL. Papa programado para el 28/12. El calendario hasta el 02/01 está en pausa.
 - Dinosaurios (01/01) y gladiador (02/01) tienen una voz anterior; se ofreció rehacerla. Sin respuesta, van como están.
-- Terminados y **esperando OK**: 19_hiroshima, 20_dinosaurios, 21_alcatraz, 22_chernobil, 23_pompeya, 24_peste, 25_trincheras, 26_apolo13, 27_everest.
+- Terminados y **esperando OK**: 19_hiroshima, 20_dinosaurios, 21_alcatraz, 22_chernobil, 23_pompeya, 24_peste, 25_trincheras, 26_apolo13, 27_everest, 30_tyson (le encantó; falta el OK para publicarlo).
 - Propuesta sin responder: Hiroshima 03/01, Alcatraz 04/01, Chernóbil 05/01, `20_dinosaurios` 06/01.
 - 29_titanic_historia (el espectador es el protagonista y se cruza con Jack y Rose de fondo): **esperando OK**; podría reemplazar a `08_titanic` el 31/12, sin confirmar. Está solo en la rama de trabajo, no en main. 28_titanic_pelicula es la versión anterior: no le gustó el enfoque. Prefiere historias propias con guiños y datos curiosos.
-- Producción en pausa hasta que vea esos nueve. Próximo tema posible: el Día D.
+- Próximo tema propuesto: el hombre que sobrevivió a las dos bombas atómicas (lo lleva el chat original). No le gustan los videos de sufrimiento minuto a minuto.
 - En el canal hay un video viejo del papa, privado y con fecha 27/12/2027: no borrarlo sin confirmación.
 - Visitas el 28/12: Muro 1.226, ratas 1.183, Navy SEAL 1.095 en unas 13 h, Corea 18. Si Corea sigue quieto, proponer otro título.
 

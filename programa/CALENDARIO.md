@@ -18,3 +18,9 @@ Si un formato rinde mal en el canal con varios videos publicados, cambiar el ord
 16_corea.mp4: lo programó el usuario a mano para el 27/12 16:30. No volver a subirlo.
 18_seal.mp4: fuera del calendario por pedido del usuario (27/12); lo sube a mano. No subirlo.
 Descartados por el usuario el 27/12 (no rehacer ni subir): pájaros, Torre Eiffel, ola de caramelo, cerebro de Einstein, baile, balde, papas fritas en la Edad Media. Los temas nuevos los elige el usuario.
+
+## Listo, sin fecha (falta el OK para publicarlo)
+
+**30_tyson.mp4**
+- Título: ¿Qué pasaría si pelearas contra Mike Tyson? 🥊
+- Descripción: A los 20 años ya era el campeón de peso pesado más joven de la historia. Contó que ofreció 10.000 dólares por pelear contra un gorila. Y a un boxeador profesional lo noqueó en 30 segundos. Pero en 1990, un hombre en el que casi nadie creía hizo lo imposible. ¿Y tú? ¿Cuántos segundos aguantarías? Te leo en los comentarios 👇 #historia #curiosidades #shorts
