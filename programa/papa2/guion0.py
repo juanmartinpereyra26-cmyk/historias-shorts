@@ -1,0 +1,12 @@
+G=[('hook','f_hook','Sacaron a un papa de su tumba... ¡para gritarle!',None,.2),
+('quien','f_quien','Roma, año 897. El muerto es Formoso. Y el que grita, ¡es el papa nuevo: Esteban VI!',{'897':'ochocientos noventa y siete','VI':'sexto'},.2),
+('juicio','f_juicio','Lo vistieron de papa, lo sentaron en un trono, ¡y empezó el juicio!',None,.22),
+('grito','f_grito','Esteban le gritaba: ¡¿por qué lo hiciste?! Y el muerto... nada.',None,.4),
+('diacono','f_diacono','Así que pusieron a un diácono al lado, ¡a contestar por el cadáver!',None,.25),
+('crimen','f_crimen','¿El crimen? Haber sido obispo de otra ciudad antes de ser papa.',None,.2),
+('mismo','f_mismo','¿Lo peor? ¡Esteban había hecho lo mismo!',None,.3),
+('culpable','f_culpable','Adivina quién perdió... ¡Culpable!',None,.25),
+('castigo','f_castigo','Le cortaron los tres dedos con los que bendecía, ¡y lo tiraron al río!',None,.25),
+('rio','f_rio','Pero el río lo devolvió. Y la gente decía... ¡que hacía milagros!',None,.22),
+('caida','f_caida','Roma explotó de rabia. Esteban terminó en la cárcel, ¡y ahí lo estrangularon!',None,.3),
+('fin','f_fin','A Formoso lo enterraron con honores. Y la Iglesia prohibió juzgar a los muertos. Todo porque un día...',None,.06)]

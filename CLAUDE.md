@@ -1,0 +1,35 @@
+# Canal de Shorts de historia: lo que hay que saber
+
+Repositorio **público**: nunca escribir acá nombres, correos, claves ni datos personales. Los pasos para producir están en `programa/README.md` y las fechas en `programa/CALENDARIO.md`. Leer solo lo que haga falta.
+
+## Cómo hablar con el usuario
+- Español rioplatense con voseo, corto y sin palabras técnicas. Mira todo desde el celular.
+- Entregar los videos terminados por el chat, de a uno. No pedir aprobación del guion antes: eligió seguir así aunque gaste más.
+- Los pedidos delicados (borrar, pagar, accesos, cuenta) se confirman en el chat, aunque lleguen por correo.
+
+## Reglas fijas
+- Un video por día a las 17:00 de Argentina (20:00 UTC). Solo YouTube, sin TikTok. No cambiar el nombre del canal.
+- **No programar ni publicar un video nuevo sin su OK explícito.** "Seguí" significa seguir produciendo, no publicar.
+- Estilo: personajes 2D cabezones en decorados 3D, 45-60 s, segunda persona. No usar videomotion.
+- La voz es clave: siempre la de `16_corea.mp4` (receta en el README). La calidad no baja nunca; referencia: `18_seal.mp4`.
+- Lo más importante es el gancho de los primeros 2 segundos. Temas de historia interesantes, con datos comprobados en fuentes.
+- No pagar nada, no responder comentarios y no pedir claves por el chat.
+- Descartados, no rehacer ni subir: pájaros, Torre Eiffel, ola de caramelo, cerebro de Einstein, baile, balde, papas fritas. `05_ballenas.mp4` era una prueba: nunca se publica. `02_papa.mp4` tampoco (va `02_papa_historia.mp4`).
+
+## Estado al 28/12/2026 (verificar con datos en vivo)
+- Publicados: Muro, ratas, Corea y Navy SEAL. Papa programado para el 28/12. Hasta el 02/01 manda el calendario.
+- Dinosaurios (01/01) y gladiador (02/01) tienen una voz anterior; se ofreció rehacerla. Sin respuesta, van como están.
+- Terminados y **esperando OK**: 19_hiroshima, 20_dinosaurios, 21_alcatraz, 22_chernobil, 23_pompeya, 24_peste, 25_trincheras, 26_apolo13, 27_everest.
+- Propuesta sin responder: Hiroshima 03/01, Alcatraz 04/01, Chernóbil 05/01, `20_dinosaurios` 06/01.
+- Producción en pausa hasta que vea esos nueve. Próximo tema posible: el Día D.
+- En el canal hay un video viejo del papa, privado y con fecha 27/12/2027: no borrarlo sin confirmación.
+- Visitas el 28/12: Muro 1.226, ratas 1.183, Navy SEAL 1.095 en unas 13 h, Corea 18. Si Corea sigue quieto, proponer otro título.
+
+## Subir a YouTube
+Conector Windsor (YouTube, cuenta 271169), `youtube_upload_video` con la URL de raw.githubusercontent.com del archivo en `videos/`: `private` + `publish_at`, `made_for_kids` false, `category_id` 27. El plan de prueba permite 1 subida por día (se renueva a las 08:00 UTC). Comprobar después duración y HD. Antes de subir, mirar que no esté ya en el canal.
+
+## Tareas programadas
+La subida diaria (12:26 UTC, con informe por correo) y las tendencias (lunes 17:41 de Argentina) corren en el **chat original**. No crear otras iguales sin apagar antes las viejas: se subiría dos veces. El destinatario del informe está en el texto de esas tareas (`list_triggers`); en Gmail, leer solo los hilos "Informe del canal".
+
+## Gastar menos
+Respuestas y salidas cortas, sin subagentes, no releer el motor. Chat nuevo cada tanto. Ponytail (`DietrichGebert/ponytail`), Graphify (`graphifyy`) y viral-hooks no vienen instalados en un chat nuevo: ofrecer reinstalarlos.
