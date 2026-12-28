@@ -6,7 +6,7 @@ from scipy.signal import resample_poly
 from guion import G
 torch.set_num_threads(2);D='../cb/al/';vo=json.load(open(D+'vocab.json'));m=Wav2Vec2ForCTC.from_pretrained(D).eval();SR=48000;PAD=vo['[PAD]' if '[PAD]' in vo else '<pad>']
 SPD=float(os.environ.get('SPD','1'));GAP=float(os.environ.get('GAP','.55'))
-FILT=(f'atempo={SPD},' if SPD!=1 else '')+'highpass=f=65,equalizer=f=3200:t=q:w=1.2:g=1.5,acompressor=threshold=-20dB:ratio=2:attack=12:release=160:makeup=2dB'
+FILT=(f'atempo={SPD},' if SPD!=1 else '')+(open('filt.txt').read().strip() if os.path.exists('filt.txt') else 'highpass=f=65,equalizer=f=3200:t=q:w=1.2:g=1.5,acompressor=threshold=-20dB:ratio=2:attack=12:release=160:makeup=2dB')
 def prep(f):
     o=f[:-4]+'.p.wav.tmp';subprocess.run(['ffmpeg','-y','-loglevel','error','-i',f,'-af',FILT,'-ar',str(SR),'-ac','1','-f','wav',o],check=True);a,_=sf.read(o,dtype='float32');os.remove(o);return a
 def align(a,L):

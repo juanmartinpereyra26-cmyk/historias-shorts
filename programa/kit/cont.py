@@ -8,5 +8,5 @@ for t in range(n):
     for k in P:
         f=B+f'{d}/pasC/{k}_{t}.wav'
         if os.path.exists(f):continue
-        a,b=[ids.index(x) for x in k.split('-')];X=' '.join(say(l[2],l[3]) for l in G[a:b+1]).replace('Navy SEAL','Neivi Sil');torch.manual_seed(7+t*53);t0=time.time();r,x=C[0]
-        w=m.generate(text=X,prompt_wav_path=B+f'corea/pas/{r}.wav',prompt_text=x,reference_wav_path=B+'papa/m_2_grave_misterio.wav',cfg_value=2.0,inference_timesteps=8);sf.write(f+'.tmp.wav',w,SR);os.rename(f+'.tmp.wav',f);print(k,t,round(len(w)/SR,1),round(time.time()-t0),flush=True)
+        a,b=[ids.index(x) for x in k.split('-')];X=' '.join(say(l[2],l[3]) for l in G[a:b+1]).replace('Navy SEAL','Neivi Sil').replace('troodon','trodón');torch.manual_seed(7+t*53);t0=time.time();r,x=C[0]
+        w=m.generate(text=X,prompt_wav_path=B+f'corea/pas/{r}.wav',prompt_text=x,reference_wav_path=B+'papa/m_2_grave_misterio.wav',cfg_value=float(os.environ.get('CFG','2.0')),inference_timesteps=int(os.environ.get('PASOS','8')));sf.write(f+'.tmp.wav',w,SR);os.rename(f+'.tmp.wav',f);print(k,t,round(len(w)/SR,1),round(time.time()-t0),flush=True)
