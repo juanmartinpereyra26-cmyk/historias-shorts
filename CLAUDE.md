@@ -22,7 +22,8 @@ Repositorio **público**: nunca escribir acá nombres, correos, claves ni datos 
 - Terminados y **esperando OK**: 19_hiroshima, 20_dinosaurios, 21_alcatraz, 22_chernobil, 23_pompeya, 24_peste, 25_trincheras, 26_apolo13, 27_everest.
 - Propuesta sin responder: Hiroshima 03/01, Alcatraz 04/01, Chernóbil 05/01, `20_dinosaurios` 06/01.
 - 29_titanic_historia (el espectador es el protagonista y se cruza con Jack y Rose de fondo): **esperando OK**; podría reemplazar a `08_titanic` el 31/12, sin confirmar. Está solo en la rama de trabajo, no en main. 28_titanic_pelicula es la versión anterior: no le gustó el enfoque. Prefiere historias propias con guiños y datos curiosos.
-- Producción en pausa hasta que vea esos nueve. Próximo tema posible: el Día D.
+- 30_dia_d (desembarco en Omaha, el espectador es el protagonista): **esperando OK**. Solo en la rama de trabajo.
+- Producción en pausa salvo pedido suyo, hasta que vea los que esperan OK.
 - En el canal hay un video viejo del papa, privado y con fecha 27/12/2027: no borrarlo sin confirmación.
 - Visitas el 28/12: Muro 1.226, ratas 1.183, Navy SEAL 1.095 en unas 13 h, Corea 18. Si Corea sigue quieto, proponer otro título.
 
