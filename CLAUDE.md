@@ -21,6 +21,7 @@ Repositorio **público**: nunca escribir acá nombres, correos, claves ni datos 
 - Dinosaurios (01/01) y gladiador (02/01) tienen una voz anterior; se ofreció rehacerla. Sin respuesta, van como están.
 - Terminados y **esperando OK**: 19_hiroshima, 20_dinosaurios, 21_alcatraz, 22_chernobil, 23_pompeya, 24_peste, 25_trincheras, 26_apolo13, 27_everest.
 - Propuesta sin responder: Hiroshima 03/01, Alcatraz 04/01, Chernóbil 05/01, `20_dinosaurios` 06/01.
+- 28_titanic_pelicula (Titanic con Jack y Rose, hecho a pedido): **esperando OK**; podría reemplazar a `08_titanic` el 31/12, sin confirmar. Está solo en la rama de trabajo, no en main.
 - Producción en pausa hasta que vea esos nueve. Próximo tema posible: el Día D.
 - En el canal hay un video viejo del papa, privado y con fecha 27/12/2027: no borrarlo sin confirmación.
 - Visitas el 28/12: Muro 1.226, ratas 1.183, Navy SEAL 1.095 en unas 13 h, Corea 18. Si Corea sigue quieto, proponer otro título.
