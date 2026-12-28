@@ -18,7 +18,7 @@ def rug(t,d=1.2,g=.7):x=T(d);AT(t,(np.sign(np.sin(2*np.pi*np.cumsum(95-35*x/d)/s
 def cae(t,g=1):AT(t,thud(38,5),g);AT(t,boom(),g);AT(t,noise(.5,30,300)*np.exp(-T(.5)*8),g*.6)
 fin_=e_('fin')
 AT(0,noise(fin_+.6,150,700),.035)
-pum(.3,1.3);x=W('hook','tyson');publ(0,1.8,.35);AT(0,horn((28,35,40),1.4),.45);pum(W('hook','o'),.9);x=W('hook','o');[maza(x+i*.28) for i in range(3)];AT(W('hook','nunca'),clang(),.35);AT(W('hook','nunca'),heart(),.8)
+pum(.3,.6);x=W('hook','tyson');publ(0,1.8,.14);AT(0,horn((28,35,40),1.4),.15);pum(W('hook','o'),.4);x=W('hook','o');[maza(x+i*.28) for i in range(3)];AT(W('hook','nunca'),clang(),.35);AT(W('hook','nunca'),heart(),.8)
 x=S['uno'];publ(x,1.2,.3);gong(W('uno','campana')-.05,.45);pum(W('uno','ya')+.12,1.2);cae(W('uno','piso'),.7);[AT(W('uno','piso')+.1+i*.42,knock(),.4) for i in range(3)]
 x=S['fraz'];AT(x+.3,pop(),.4);publ(x,1,.25);pum(W('fraz','lo')+.16,1.1);x=W('fraz','treinta');[AT(x+i*.11,knock(),.2) for i in range(9)];AT(x+1.05,ding(),.4)
 x=S['dos'];AT(x,pop(),.4);x=W('dos','corres');[AT(x+i*.13,knock(),.38) for i in range(8)];ola_=noise(1,200,1200)*np.sin(np.pi*T(1))**2;AT(x,ola_,.3);x=W('dos','mala');AT(x,scratch(),.3);pum(e_('dos')-.12,1.2)
