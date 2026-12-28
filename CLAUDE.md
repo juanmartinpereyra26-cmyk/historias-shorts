@@ -19,6 +19,9 @@ Repositorio **público**: nunca escribir acá nombres, correos, claves ni datos 
   - Efecto de sonido propio en cada golpe de la historia, sin tapar la voz.
   - Voz: varias tomas de cada tramo y elegir la más expresiva; parecido 0,92 o más en la voz final, y que se entienda todo.
   - Historia con el espectador de protagonista, datos comprobados y remate final.
+  - Desde el primer cuadro: cara enorme, golpe o acción y el nombre del tema en grande. Primera frase de 2 s o menos, sin destellos blancos.
+  - Texturas PBR en los decorados (ya vienen en `programa/tyson/extra2.js`).
+  - Unos 45-50 s y final con una pregunta al que mira.
 - Lo más importante es el gancho de los primeros 2 segundos. Temas de historia interesantes, con datos comprobados en fuentes.
 - No pagar nada, no responder comentarios y no pedir claves por el chat.
 - Descartados, no rehacer ni subir: pájaros, Torre Eiffel, ola de caramelo, cerebro de Einstein, baile, balde, papas fritas. `05_ballenas.mp4` era una prueba: nunca se publica. `02_papa.mp4` tampoco (va `02_papa_historia.mp4`).
