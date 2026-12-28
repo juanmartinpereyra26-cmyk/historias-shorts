@@ -23,6 +23,7 @@ Repositorio **público**: nunca escribir acá nombres, correos, claves ni datos 
 - Propuesta sin responder: Hiroshima 03/01, Alcatraz 04/01, Chernóbil 05/01, `20_dinosaurios` 06/01.
 - 29_titanic_historia (el espectador es el protagonista y se cruza con Jack y Rose de fondo): **esperando OK**; podría reemplazar a `08_titanic` el 31/12, sin confirmar. Está solo en la rama de trabajo, no en main. 28_titanic_pelicula es la versión anterior: no le gustó el enfoque. Prefiere historias propias con guiños y datos curiosos.
 - 30_dia_d (desembarco en Omaha, el espectador es el protagonista): **esperando OK**. Solo en la rama de trabajo.
+- 31_tyson (condenado a pelear contra Mike Tyson hasta ganarle, bucle de intentos): **esperando OK**. Solo en la rama de trabajo. Día D le gustó, pero sin OK para programarlo.
 - Producción en pausa salvo pedido suyo, hasta que vea los que esperan OK.
 - En el canal hay un video viejo del papa, privado y con fecha 27/12/2027: no borrarlo sin confirmación.
 - Visitas el 28/12: Muro 1.226, ratas 1.183, Navy SEAL 1.095 en unas 13 h, Corea 18. Si Corea sigue quieto, proponer otro título.
