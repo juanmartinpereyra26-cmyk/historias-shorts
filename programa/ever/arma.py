@@ -1,0 +1,9 @@
+import re,os
+c=open('../corea/escenas.js').read().split('\n')
+ok=('HATS.gorra','function bl','function el','const DI','HATS.none','function estre','const vent','const fono','const mano','const papelito','const cruz','const silu')
+n=open('../napo/arma.py').read();m2=n[n.index('# --- cuerpo'):]
+mej=open('../napo/mejoras.js').read().replace("const GR={","const GR={cres:['#fff0d0','#2a5ab0',.16],cuer:['#ffe4c8','#3a5a9a',.18],torm:['#d8ecff','#2a4470',.22],tnoc:['#b8d0ff','#0c2060',.22],alba:['#ffd8b0','#6a4aa0',.1],lejo:['#fff0d8','#1c4aa8',.14],camp:['#fff0d0','#2a5ab0',.14],calb:['#ffd8b0','#6a4aa0',.1],sala:['#ffd8a0','#4a2440',.18],").replace("new Set(['napo','s1','s2','ale','lib'])","new Set([])").replace("sol:['s1','s2'],rey:['zar','brit','jose','r1','r2','r3'],ofi:['ale','lib'],","").replace("civ:['vos','vosb']","civ:['vos']")
+nv=open('nuevo.js').read();i=nv.index('const NOCHE=')
+open('escenas.js','w').write('\n'.join(l for l in c if l.startswith(ok))+'\n'+nv.replace('const NOCHE=','const AZN=0,NOCHE=')) # AZN: marca donde entra mejoras
+open('mejoras.js','w').write(mej)
+exec(m2.replace("f[j:])","f[j:]+open('extra2.js').read())"))
