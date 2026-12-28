@@ -1,13 +1,13 @@
 # Cómo se hace un Short
 
 Estilo: personajes 2D cabezones en decorados 3D, subtítulos de una palabra, voz VoxCPM2.
-`ever/` es la plantilla más reciente (los guiones y datos en `fuentes/`, el motor en `kit/`). Para un video nuevo, copia esa carpeta con otro nombre.
+`tyson/` es la plantilla (la de calidad mínima; los guiones y datos en `fuentes/`, el motor en `kit/`). Para un video nuevo, copia esa carpeta con otro nombre.
 
 `S` es la carpeta de trabajo (el scratchpad de la sesión). Nada se renderiza dentro del repositorio.
 
 1. **Armar el espacio:** `bash programa/restaurar.sh $S todo` (en segundo plano; baja unos 11 GB). Con `dibujo` en lugar de `todo` alcanza para lo visual.
 2. **Tema:** `python3 yt/s.py "búsqueda"` lista Shorts por visitas. Verificar los datos con fuentes antes de escribir.
-3. **Guion:** copiar `ever/` a una carpeta nueva y cambiar `guion.py`: segunda persona, protagonista de gorra roja, gancho "¿Qué pasaría si...?", 45-60 s.
+3. **Guion:** copiar `tyson/` a una carpeta nueva y cambiar `guion.py`: segunda persona, protagonista de gorra roja, gancho "¿Qué pasaría si...?", 45-60 s.
 4. **Voz:** desde `$S/voz`: `PASOS=14 OMP_NUM_THREADS=4 nohup env/bin/python cont.py <proyecto> 1 <primera-última> ...` (ids de líneas del guion; 1 = cantidad de tomas). Continúa una toma real de Corea y por eso mantiene la misma voz. Sale en `<proyecto>/pasC/`, unos 3 min o más por tramo.
 5. **Control de voz:** `cd $S; python3 sim.py '<proyecto>/pasC/*.wav'` (parecido 0,89 o más). Transcribir: `ffmpeg -i X.wav -ar 16000 -ac 1 ../t16.wav; python3 ../voz/as.py ../t16.wav`. Repetir el tramo que falle; copiar los buenos a `pas/`.
 6. **Tiempos:** desde el proyecto: `../cbv/bin/python ../kit/voz2.py` crea `voz.wav` y `tl.json`.
