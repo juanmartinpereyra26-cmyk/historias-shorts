@@ -1,0 +1,1 @@
+python3 ../kit/gen.py 2>&1|tail -1;node_modules/.bin/esbuild src.js --bundle --format=iife --outfile=b.js --log-level=error 2>&1 | grep ERR; node r.js sheet $1 A 2>&1|cut -c1-200|tail -4;rm -f h1*;ffmpeg -v error -y -framerate 1 -i sA/%02d.jpg -vf "scale=330:-1,tile=6x3" h1_%d.jpg; ls h1*
