@@ -11,7 +11,13 @@ Repositorio **público**: nunca escribir acá nombres, correos, claves ni datos 
 - Un video por día a las 17:00 de Argentina (20:00 UTC). Solo YouTube, sin TikTok. No cambiar el nombre del canal.
 - **No programar ni publicar un video nuevo sin su OK explícito.** "Seguí" significa seguir produciendo, no publicar.
 - Estilo: personajes 2D cabezones en decorados 3D, 45-60 s, segunda persona. No usar videomotion.
-- La voz es clave: siempre la de `16_corea.mp4` (receta en el README). La calidad no baja nunca; referencia: `18_seal.mp4`.
+- La voz es clave: siempre la de `16_corea.mp4` (receta en el README). La calidad no baja nunca.
+- **Calidad MÍNIMA de todo video nuevo: `31_tyson.mp4`** (pedido del usuario). Si no la iguala, no se entrega. Partir de `programa/tyson/` y cumplir como mínimo:
+  - Unos 50 planos por minuto (cerca de uno por segundo), con movimiento desde el primer cuadro.
+  - Decorados 3D y personajes propios del tema, con ropa, pelo y gestos cuidados; ninguna cara tapada ni cortada.
+  - Efecto de sonido propio en cada golpe de la historia, sin tapar la voz.
+  - Voz: varias tomas de cada tramo y elegir la más expresiva; parecido 0,92 o más en la voz final, y que se entienda todo.
+  - Historia con el espectador de protagonista, datos comprobados y remate final.
 - Lo más importante es el gancho de los primeros 2 segundos. Temas de historia interesantes, con datos comprobados en fuentes.
 - No pagar nada, no responder comentarios y no pedir claves por el chat.
 - Descartados, no rehacer ni subir: pájaros, Torre Eiffel, ola de caramelo, cerebro de Einstein, baile, balde, papas fritas. `05_ballenas.mp4` era una prueba: nunca se publica. `02_papa.mp4` tampoco (va `02_papa_historia.mp4`).
