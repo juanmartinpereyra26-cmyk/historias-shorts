@@ -17,7 +17,7 @@ Repositorio **público**: nunca escribir acá nombres, correos, claves ni datos 
 - Descartados, no rehacer ni subir: pájaros, Torre Eiffel, ola de caramelo, cerebro de Einstein, baile, balde, papas fritas. `05_ballenas.mp4` era una prueba: nunca se publica. `02_papa.mp4` tampoco (va `02_papa_historia.mp4`).
 
 ## Estado al 28/12/2026 (verificar con datos en vivo)
-- Publicados: Muro, ratas, Corea y Navy SEAL. Papa programado para el 28/12. Hasta el 02/01 manda el calendario.
+- Publicados: Muro, ratas, Corea y Navy SEAL. Papa programado para el 28/12. El calendario hasta el 02/01 está en pausa.
 - Dinosaurios (01/01) y gladiador (02/01) tienen una voz anterior; se ofreció rehacerla. Sin respuesta, van como están.
 - Terminados y **esperando OK**: 19_hiroshima, 20_dinosaurios, 21_alcatraz, 22_chernobil, 23_pompeya, 24_peste, 25_trincheras, 26_apolo13, 27_everest.
 - Propuesta sin responder: Hiroshima 03/01, Alcatraz 04/01, Chernóbil 05/01, `20_dinosaurios` 06/01.
@@ -30,7 +30,9 @@ Repositorio **público**: nunca escribir acá nombres, correos, claves ni datos 
 Conector Windsor (YouTube, cuenta 271169), `youtube_upload_video` con la URL de raw.githubusercontent.com del archivo en `videos/`: `private` + `publish_at`, `made_for_kids` false, `category_id` 27. El plan de prueba permite 1 subida por día (se renueva a las 08:00 UTC). Comprobar después duración y HD. Antes de subir, mirar que no esté ya en el canal.
 
 ## Tareas programadas
-La subida diaria (12:26 UTC, con informe por correo) y las tendencias (lunes 17:41 de Argentina) corren en el **chat original**. No crear otras iguales sin apagar antes las viejas: se subiría dos veces. El destinatario del informe está en el texto de esas tareas (`list_triggers`); en Gmail, leer solo los hilos "Informe del canal".
+- La **subida diaria está apagada** desde el 28/12/2026 por pedido del usuario: nada se sube solo y `CALENDARIO.md` queda en pausa. No volver a encenderla ni crear otra sin que lo pida.
+- El informe de tendencias (lunes 17:41 de Argentina) sigue activo en el **chat original**. No crear otro igual sin apagar ese.
+- El destinatario del informe está en el texto de esas tareas (`list_triggers`); en Gmail, leer solo los hilos "Informe del canal".
 
 ## Gastar menos
 Respuestas y salidas cortas, sin subagentes, no releer el motor. Chat nuevo cada tanto. viral-hooks no viene instalado en un chat nuevo: ofrecer reinstalarlo.
