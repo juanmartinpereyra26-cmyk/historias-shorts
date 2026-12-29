@@ -12,5 +12,6 @@ G=[
 ('frio','k_frio','Minuto cinco: sin eso, tienes frío, estás pálido... y todo se apaga.',P,0.28),
 ('amb','k_amb','Pero si aguantas, ¡llega la ambulancia! Los médicos la llaman la hora de oro.',P,0.28),
 ('bala','k_bala','¿Y la bala? ¡Jamás intentes sacarla! Muchas veces se queda adentro para siempre.',P,0.28),
+('repaso','k_repaso','Grábatelo: ¡presiona!... torniquete... y que llamen ya.',P,.28),
 ('fin','k_fin','Ahora dime... ¿sabrías hacer un torniquete?',P,0.08),
 ]

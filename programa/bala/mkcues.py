@@ -29,6 +29,7 @@ AT(S['torni'],ding(),.3);x=W('torni','un');AT(x,whoosh(),.5);AT(x+.1,clang(),.3)
 x=S['frio'];d=e_('frio')-x;AT(x,noise(d,300,1500)*np.sin(np.pi*T(d)/d),.16);late(x,W('frio','y'),.8,.7);late(W('frio','y'),e_('frio'),1.0,1.0);AT(W('frio','sin'),horn((33,39),1.2),.35);AT(W('frio','y'),bell(196),.3)
 x=S['amb'];pum(x+(e_('amb')-x)*.06,.6);x=W('amb','llega');sir(x,W('amb','la',1)-x);AT(x,horn((45,52,57),.8),.3);x=W('amb','la',1);AT(x,harp(),.45);AT(x,bell(880),.2)
 AT(S['bala'],pop(),.5);AT(S['bala']+.1,whoosh(),.4);x=W('bala','jamás');AT(x+.25,buzz(.5),.4);pum(x+.25,.6);AT(W('bala','muchas'),ding(),.3);AT(W('bala','para'),pop(),.4)
+AT(S['repaso'],horn((45,52,57),.7),.25);x=W('repaso','presiona');pum(x,.7);x=W('repaso','torniquete');pum(x,.7);AT(x+.1,clang(),.25);x=W('repaso','y');[AT(x+i*.14,bell(1046),.22) for i in range(3)]
 AT(S['fin'],harp(),.35);late(W('fin','sabrías'),fin_+.3,.5,.55);pum(W('fin','torniquete'),.7)
 '''
 open('cues.py','w').write(head+'\n'.join(defs)+'\n'+fx)
