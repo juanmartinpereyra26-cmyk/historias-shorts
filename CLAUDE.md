@@ -34,7 +34,7 @@ Repositorio **público**: nunca escribir acá nombres, correos, claves ni datos 
 - 29_titanic_historia (el espectador es el protagonista y se cruza con Jack y Rose de fondo): **esperando OK**; podría reemplazar a `08_titanic` el 31/12, sin confirmar. Está solo en la rama de trabajo, no en main. 28_titanic_pelicula es la versión anterior: no le gustó el enfoque. Prefiere historias propias con guiños y datos curiosos.
 - 30_dia_d (desembarco en Omaha, el espectador es el protagonista): **esperando OK**. Solo en la rama de trabajo.
 - 31_tyson (condenado a pelear contra Mike Tyson hasta ganarle, bucle de intentos): **esperando OK**. Solo en la rama de trabajo. Día D le gustó, pero sin OK para programarlo.
-- 32_disparo (qué pasa minuto a minuto si te disparan, 48 s): **esperando OK**. Solo en la rama de trabajo; fuentes en `programa/bala/`.
+- 32_disparo ("Te quedan cinco minutos de vida", 43 s, con cuenta regresiva y barra de sangre): **esperando OK**. Solo en la rama de trabajo; fuentes en `programa/bala/`. Probó imágenes fotorrealistas y las rechazó: quiere la animación de dibujos como Tyson, pero mejor.
 - Producción en pausa salvo pedido suyo, hasta que vea los que esperan OK.
 - En el canal hay un video viejo del papa, privado y con fecha 27/12/2027: no borrarlo sin confirmación.
 - Visitas el 28/12: Muro 1.226, ratas 1.183, Navy SEAL 1.095 en unas 13 h, Corea 18. Si Corea sigue quieto, proponer otro título.
@@ -46,7 +46,7 @@ Conector Windsor (YouTube, cuenta 271169), `youtube_upload_video` con la URL de 
 La subida diaria (12:26 UTC, con informe por correo) y las tendencias (lunes 17:41 de Argentina) corren en el **chat original**. No crear otras iguales sin apagar antes las viejas: se subiría dos veces. El destinatario del informe está en el texto de esas tareas (`list_triggers`); en Gmail, leer solo los hilos "Informe del canal".
 
 ## Gastar menos
-Respuestas y salidas cortas, sin subagentes, no releer el motor. Chat nuevo cada tanto. viral-hooks no viene instalado en un chat nuevo: ofrecer reinstalarlo.
+Respuestas y salidas cortas, sin subagentes, no releer el motor. Chat nuevo cada tanto. viral-hooks (ganchos) no viene instalado en un chat nuevo: ofrecer reinstalarlo (`github.com/rediumvex/viral-hooks-skill`, copiar `SKILL.md` y `hooks-database.md` a `~/.claude/skills/viral-hooks/`).
 
 **Ponytail: usarlo siempre** (pedido del usuario): el cambio más chico que resuelva todo, sin bajar la calidad del video. Si falta: `claude plugin marketplace add DietrichGebert/ponytail && claude plugin install ponytail@ponytail`.
 

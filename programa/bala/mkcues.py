@@ -2,9 +2,9 @@ c=open('../corea/cues.py').read();i=c.index('#FX');defs=[]
 for l in c[i:].split('\n'):
     if l.startswith(('#FX','def ','    ')):defs.append(l)
     else:break
-head='''BPM=96;ORG=.4;DRUM=1;A=[[45,52,57],[41,48,53],[48,52,55],[43,50,55]]
+head='''BPM=112;ORG=.4;DRUM=1;A=[[45,52,57],[41,48,53],[48,52,55],[43,50,55]]
 e_=lambda l:S[l]+D[l]
-quiet=[(W('hook','te')-.05,W('hook','te')+.5),(W('frio','y'),e_('frio')),(S['aviso'],e_('aviso'))]
+quiet=[(W('hook','te')-.05,W('hook','te')+.5),(W('frio','y'),e_('frio')+.4)]
 '''
 fx=r'''def pum(t,g=1):AT(t,thud(48,7),g);AT(t,noise(.16,300,3800)*np.exp(-T(.16)*32),g*.55);AT(t,boom(),g*.55);AT(t-.13,whoosh(),g*.45)
 def gong(t,g=.4,n=3):[(AT(t+i*.24,bell(880),g),AT(t+i*.24,bell(1320),g*.6),AT(t+i*.24,clang(),g*.35)) for i in range(n)]
@@ -19,17 +19,16 @@ def late(a,b,p,g=.6):
     x=a
     while x<b:AT(x,heart(),g);x+=p
 def sir(t,d,g=.16):x=T(d);AT(t,np.sin(2*np.pi*np.cumsum(760+220*np.sign(np.sin(2*np.pi*1.6*x)))/sr)*np.minimum(1,np.minimum(x*4,(d-x)*4)),g)
-AT(.02,boom(),.45);AT(.02,noise(.14,300,7000)*np.exp(-T(.14)*30),.4);AT(W('hook','de'),whoosh(),.6);pum(W('hook','en'),.5)
-x=S['seg1'];AT(x,pop(),.4);late(x,e_('seg1'),.55,.45);AT(W('seg1','adrenalina'),horn((40,47,52),1),.25)
-x=S['seg10'];AT(x,pop(),.4);AT(W('seg10','llega'),noise(.7,2500,8000)*np.sin(np.pi*T(.7)/.7),.16);cae(e_('seg10')-.5,.9)
-x=S['min1'];AT(x,ding(),.3);late(x,e_('min1'),.36,.75);[AT(W('min1','pierdes')+i*.32,pop(),.18) for i in range(5)]
-x=S['aviso'];late(x,W('aviso','puedes'),.4,.7);AT(W('aviso','arteria'),boom(),.7);AT(W('aviso','arteria'),scratch(),.25);[AT(W('aviso','puedes')+i*.22,knock(),.4) for i in range(int((e_('aviso')-W('aviso','puedes'))/.22))]
-x=S['ayuda'];AT(x,whoosh(),.5);[AT(x+i*.2,knock(),.25) for i in range(6)];x=W('ayuda','con');[pum(x+i*.45,.35) for i in range(3)];AT(W('ayuda','sin'),clang(),.25)
-x=S['torni'];AT(x,ding(),.3);x=W('torni','un');AT(x,whoosh(),.5);AT(x+.1,clang(),.3);x=W('torni','bien');[AT(x+i*.09,knock(),.45) for i in range(6)];pum(x+.2,.8)
-x=S['frio'];AT(x,noise(e_('frio')-x,300,1500)*np.sin(np.pi*T(e_('frio')-x)/(e_('frio')-x)),.16);late(x,W('frio','y'),.9,.6);late(W('frio','y'),e_('frio'),.8,1.0)
-x=S['amb'];sir(x,S['oro']-x+1.2);AT(W('amb','llega'),horn((45,52,57),.8),.3);AT(x,boom(),.6)
-x=W('oro','hora');AT(x,harp(),.45);AT(x,bell(880),.25);x=W('oro','cuanto');sir(x,W('oro','entres')-x,.1);x=W('oro','entres');AT(x,whoosh(),.5);[AT(x+.3+i*.55,bell(1320),.14) for i in range(3)]
-x=S['bala'];AT(x,pop(),.45);AT(W('bala','muchas'),ding(),.35);AT(W('bala','sacarla'),whoosh(),.4)
-x=S['fin'];AT(x,harp(),.35);x=W('fin','llama');[AT(x+i*.14,bell(1046),.22) for i in range(3)];pum(W('fin','y'),.7);AT(W('fin','lo'),ding(),.45);late(W('fin','lo'),fin_+.3,.5,.5)
+AT(.08,boom(),.55);AT(.08,noise(.14,300,7000)*np.exp(-T(.14)*30),.45);AT(.02,whoosh(),.3)
+x=W('hook','cinco');[AT(x+i*.28,knock(),.4) for i in range(4)];AT(W('hook','vida'),horn((38,44),.8),.3)
+AT(S['pierna'],whoosh(),.5);pum(W('pierna','acaba'),.8);AT(W('pierna','arteria'),scratch(),.25);AT(W('pierna','de'),boom(),.5)
+x=S['seg'];AT(x,pop(),.4);AT(W('seg','ni'),ding(),.3);AT(W('seg','la'),horn((40,47,52),1),.22);late(W('seg','la'),e_('seg'),.45,.5);AT(W('seg','engaña'),boom(),.6)
+x=S['min1'];cae(x+.1,.8);late(x+.5,e_('min1'),.36,.75);[AT(W('min1','saca')+i*.28,pop(),.2) for i in range(5)]
+x=S['manos'];AT(x,whoosh(),.5);[AT(x+i*.2,knock(),.25) for i in range(6)];pum(W('manos','apretar'),.7);[pum(W('manos','con')+i*.4,.3) for i in range(3)];AT(W('manos','sin'),clang(),.3)
+AT(S['torni'],ding(),.3);x=W('torni','un');AT(x,whoosh(),.5);AT(x+.1,clang(),.3);x=W('torni','más');[AT(x+i*.09,knock(),.45) for i in range(6)];pum(W('torni','va'),.8);x=W('torni','y');AT(x,harp(),.45);AT(x,ding(),.45);AT(x+.15,coin(),.3)
+x=S['frio'];d=e_('frio')-x;AT(x,noise(d,300,1500)*np.sin(np.pi*T(d)/d),.16);late(x,W('frio','y'),.8,.7);late(W('frio','y'),e_('frio'),1.0,1.0);AT(W('frio','sin'),horn((33,39),1.2),.35);AT(W('frio','y'),bell(196),.3)
+x=S['amb'];pum(x+(e_('amb')-x)*.06,.6);x=W('amb','llega');sir(x,W('amb','la',1)-x);AT(x,horn((45,52,57),.8),.3);x=W('amb','la',1);AT(x,harp(),.45);AT(x,bell(880),.2)
+AT(S['bala'],pop(),.5);AT(S['bala']+.1,whoosh(),.4);x=W('bala','jamás');AT(x+.25,buzz(.5),.4);pum(x+.25,.6);AT(W('bala','muchas'),ding(),.3);AT(W('bala','para'),pop(),.4)
+AT(S['fin'],harp(),.35);late(W('fin','sabrías'),fin_+.3,.5,.55);pum(W('fin','torniquete'),.7)
 '''
 open('cues.py','w').write(head+'\n'.join(defs)+'\n'+fx)

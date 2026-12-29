@@ -3,15 +3,14 @@
 # pmc.ncbi.nlm.nih.gov/articles/PMC9462949 (hora de oro); estudios de fragmentos retenidos (cerca de 75% de sobrevivientes queda con bala o fragmentos).
 P={}
 G=[
-('hook','k_hook','¡Te acaban de disparar!... en la pierna.',P,.28),
-('seg1','k_seg1','Segundo uno: a veces ni lo sientes. Tu cuerpo se llena de adrenalina.',P,.28),
-('seg10','k_seg10','Segundo diez: llega el ardor... y la pierna no responde.',P,.28),
-('min1','k_min1','Minuto uno: tu corazón se acelera... y pierdes sangre muy rápido.',P,.28),
-('aviso','k_aviso','Si tocó una arteria grande, puedes tener solo cinco minutos.',P,.28),
-('ayuda','k_ayuda','Minuto dos: alguien aprieta la herida con las dos manos. ¡Sin soltar!',P,.28),
-('torni','k_torni','Minuto tres: un torniquete, más arriba de la herida. ¡Bien fuerte!',P,.28),
-('frio','k_frio','Minuto cinco: tienes frío, estás pálido... y todo se apaga.',P,.28),
-('amb','k_amb','Minuto ocho... ¡llega la ambulancia!',P,.28),
-('oro','k_oro','Los médicos la llaman la hora de oro: cuanto antes entres al quirófano, mejor.',P,.28),
-('bala','k_bala','¿Y la bala? Muchas veces... ¡se queda adentro! Sacarla puede hacer más daño.',P,.28),
-('fin','k_fin','Si ves a alguien así: llama a emergencias y aprieta. ¿Lo sabías?',P,.08)]
+('hook','k_hook','Te quedan... ¡cinco minutos de vida!',P,0.28),
+('pierna','k_pierna','Una bala te acaba de romper una arteria de la pierna.',P,0.28),
+('seg','k_seg','Y lo peor... es que casi ni lo sientes. La adrenalina te engaña.',P,0.28),
+('min1','k_min1','Minuto uno: tu corazón se acelera... y cada latido te saca más sangre.',P,0.28),
+('manos','k_manos','Minuto dos: alguien tiene que apretar la herida con las dos manos. ¡Sin soltar!',P,0.28),
+('torni','k_torni','Minuto tres: un torniquete, más arriba de la herida. Va a doler muchísimo... ¡y es buena señal!',P,0.28),
+('frio','k_frio','Minuto cinco: sin eso, tienes frío, estás pálido... y todo se apaga.',P,0.28),
+('amb','k_amb','Pero si aguantas, ¡llega la ambulancia! Los médicos la llaman la hora de oro.',P,0.28),
+('bala','k_bala','¿Y la bala? ¡Jamás intentes sacarla! Muchas veces se queda adentro para siempre.',P,0.28),
+('fin','k_fin','Ahora dime... ¿sabrías hacer un torniquete?',P,0.08),
+]
