@@ -19,7 +19,7 @@ Repositorio **público**: nunca escribir acá nombres, correos, claves ni datos 
 ## Estado al 28/12/2026 (verificar con datos en vivo)
 - Publicados: Muro, ratas, Corea, Navy SEAL y Tyson (30_tyson, lo subió el usuario el 28/12; no volver a subirlo). Papa programado para el 28/12. El calendario hasta el 02/01 está en pausa. Triatlón dramático (32_triatlon_dramatico, YouTube 4Rui6Arb6Vs) PUBLICADO por el usuario el 29/12 21:38 Arg; la primera versión, 31_triatlon, no se publica.
 - Dinosaurios (01/01) y gladiador (02/01) tienen una voz anterior; se ofreció rehacerla. Sin respuesta, van como están.
-- Terminados y **esperando OK**: 19_hiroshima, 20_dinosaurios, 21_alcatraz, 22_chernobil, 23_pompeya, 24_peste, 25_trincheras, 26_apolo13, 27_everest.
+- Terminados y **esperando OK**: 19_hiroshima, 20_dinosaurios, 21_alcatraz, 22_chernobil, 23_pompeya, 24_peste, 25_trincheras, 26_apolo13, 27_everest, 33_everest_subida (persona común que sube sin entrenar, 30/12).
 - Propuesta sin responder: Hiroshima 03/01, Alcatraz 04/01, Chernóbil 05/01, `20_dinosaurios` 06/01.
 - 29_titanic_historia (el espectador es el protagonista y se cruza con Jack y Rose de fondo): **esperando OK**; podría reemplazar a `08_titanic` el 31/12, sin confirmar. Está solo en la rama de trabajo, no en main. 28_titanic_pelicula es la versión anterior: no le gustó el enfoque. Prefiere historias propias con guiños y datos curiosos.
 - Próximo tema propuesto: el hombre que sobrevivió a las dos bombas atómicas (lo lleva el chat original). No le gustan los videos de sufrimiento minuto a minuto.
