@@ -17,7 +17,7 @@ Repositorio **público**: nunca escribir acá nombres, correos, claves ni datos 
 - Descartados, no rehacer ni subir: pájaros, Torre Eiffel, ola de caramelo, cerebro de Einstein, baile, balde, papas fritas. `05_ballenas.mp4` era una prueba: nunca se publica. `02_papa.mp4` tampoco (va `02_papa_historia.mp4`).
 
 ## Estado al 28/12/2026 (verificar con datos en vivo)
-- Publicados: Muro, ratas, Corea, Navy SEAL y Tyson (30_tyson, lo subió el usuario el 28/12; no volver a subirlo). Papa programado para el 28/12. El calendario hasta el 02/01 está en pausa. Triatlón (31_triatlon) terminado el 29/12, sin publicar: espera el OK del usuario.
+- Publicados: Muro, ratas, Corea, Navy SEAL y Tyson (30_tyson, lo subió el usuario el 28/12; no volver a subirlo). Papa programado para el 28/12. El calendario hasta el 02/01 está en pausa. Triatlón: versión dramática 32_triatlon_dramatico (30/12, la que pidió el usuario) y primera versión 31_triatlon; ninguna publicada, esperan su OK.
 - Dinosaurios (01/01) y gladiador (02/01) tienen una voz anterior; se ofreció rehacerla. Sin respuesta, van como están.
 - Terminados y **esperando OK**: 19_hiroshima, 20_dinosaurios, 21_alcatraz, 22_chernobil, 23_pompeya, 24_peste, 25_trincheras, 26_apolo13, 27_everest.
 - Propuesta sin responder: Hiroshima 03/01, Alcatraz 04/01, Chernóbil 05/01, `20_dinosaurios` 06/01.
