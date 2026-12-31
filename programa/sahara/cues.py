@@ -1,6 +1,6 @@
 BPM=92;ORG=.36;DRUM=1.05;A=[[33,40,45],[29,36,41],[26,33,38],[28,35,40]]
 e_=lambda l:S[l]+D[l]
-quiet=[(S['quieto'],W('quieto','pero')),(S['nadie'],e_('nadie')),(W('heli','y'),e_('heli')),(W('templo','bueno'),W('templo','murciélagos')),(W('carpas','pero'),e_('carpas')),(W('fin','imagínate'),e_('fin'))]
+quiet=[(S['quieto'],W('quieto','pero')),(S['nadie'],e_('nadie')),(W('heli','y'),e_('heli')),(W('templo','bueno'),W('templo','murciélagos')),(W('calor','y'),e_('calor')),(W('sed','ya'),e_('sed')),(W('circ','y'),W('circ','son')),(W('mama','y'),e_('mama')),(W('carpas','otro'),W('carpas','te')),(W('carpas','pero'),e_('carpas')),(W('fin','imagínate'),e_('fin'))]
 #FX
 def fanf(t,g=.3,b=50):
     for i,(k,d) in enumerate([(0,.16),(0,.16),(7,.2),(12,.7)]):AT(t+[0,.17,.34,.52][i],horn((b+k,b+k+7),d+.1),g)
@@ -36,8 +36,13 @@ x=S['quieto'];dd=W('quieto','pero')-x;viento(x,dd+.4,.4);lat(x,dd,.7,.7);x=W('qu
 x=S['nadie'];viento(x,2.6,.28);AT(x+.2,harp(),.18);x=W('nadie','ni');AT(x,noise(1.2,1800,6000),.14);AT(x+.4,horn((26,25),1.2),.32)
 x=S['heli'];dd=W('heli','y')-x;AT(x,bell(1320),.3);rotor(x,dd+1.6,.75);AT(x,horn((33,40,45,49),1.4),.4);x=W('heli','y');dd=e_('heli')-x;AT(x,whoosh(),.9);AT(x+dd*.5,horn((28,27,26),1.2),.36)
 x=S['templo'];viento(x,2,.25);paso(x,5,.42,.26);x=W('templo','bueno');AT(x,knock(),.4);lat(x,W('templo','murciélagos')-x,.9,.45);x=W('templo','murciélagos');hit(x,1.6);alas(x,26,.6);AT(x,horn((21,27,33),1.4),.46);AT(x+.1,noise(.5,3000,8000),.2)
-x=S['dias'];[AT(x+.25+i*.26,noise(.06,700,4200),.4) for i in range(6)];AT(x,pop(),.4);x=W('dias','y');paso(x,3,.4,.26);x=W('dias','nueve');dd=(e_('dias')-x)*.8;[(AT(x+i*dd/9,pop(),.42),AT(x+i*dd/9,bell(520+i*70),.17)) for i in range(9)];AT(x+dd,boom(),1.1)
-x=S['carpas'];AT(x,harp(),.36);AT(x,horn((33,40,45),1.4),.32);x=W('carpas','te');hit(x,1);pub(x,1.6,.36);AT(x,horn((33,40,45,49),1.6),.42);x=W('carpas','pero');AT(x,buzz(),.18);[AT(x+i*.12,pop(),.42) for i in range(3)];lat(x+.4,e_('carpas')-x-.4,.9,.42)
+x=S['calor'];hit(x,1.2);AT(x,noise(D['calor']+.2,2500,7000),.05);AT(x,horn((21,27,33),2),.42);x=W('calor','y');viento(x,e_('calor')-x,.3);paso(x,3,.5,.22)
+x=S['sed'];AT(x,horn((21,22,28),2.2),.36);sorbo(x+.2,3,.3);lat(x,D['sed'],.95,.62);x=W('sed','ya');[(AT(x+i*.85,pop(),.3),AT(x+.55+i*.85,noise(.5,3000,8000),.16)) for i in range(2)]
+x=S['agua'];AT(x,harp(),.5);AT(x,bell(1320),.3);AT(x,horn((33,40,45,49),1.6),.36);x=W('agua','corres');dd=W('agua','y')-x;paso(x,int(dd*.45/.16),.16,.4);AT(x+dd*.5,whoosh(),.9);x=W('agua','y');hit(x,1.7);AT(x,noise(.6,500,3500),.4);AT(x+.1,horn((28,27,21),1.5),.4)
+x=S['circ'];dd=W('circ','y')-x;viento(x,dd,.4);paso(x,int(dd/.45),.45,.3);AT(x,horn((21,28),2.2),.24);x=W('circ','y');AT(x,pop(),.4);AT(x+.4,bell(880),.2);x=W('circ','son');hit(x,1.7);AT(x,horn((21,27,33),1.6),.5);x=W('circ','estás');AT(x,whoosh(),.8);dd=e_('circ')-x;tic(x,int(dd/.2),.2,.26);lat(x,dd,.8,.5);AT(x+dd*.75,boom(),1)
+x=S['mama'];AT(x,harp(),.42);AT(x,bell(660),.26);AT(x+.5,bell(880),.2);x=W('mama','te');AT(x,horn((33,40,45,49),1.8),.3);AT(x,bell(990),.24);x=W('mama','corres');dd=W('mama','y')-x;paso(x,int(dd*.7/.18),.18,.36);lat(x,dd,.8,.4);x=W('mama','y');AT(x-.1,whoosh(),1);AT(x,noise(1.1,800,5000),.2);viento(x,e_('mama')-x,.5);AT(x+.3,horn((28,27,21),2),.34)
+x=S['dias'];[AT(x+.25+i*.26,noise(.06,700,4200),.4) for i in range(6)];AT(x,pop(),.4);x=W('dias','nueve');dd=(e_('dias')-x)*.8;[(AT(x+i*dd/9,pop(),.42),AT(x+i*dd/9,bell(520+i*70),.17)) for i in range(9)];AT(x+dd,boom(),1.1)
+x=S['carpas'];AT(x,harp(),.36);AT(x,horn((33,40,45),1.4),.32);x=W('carpas','otro');AT(x,buzz(),.16);lat(x,W('carpas','te')-x,.9,.45);x=W('carpas','te');hit(x,1);pub(x,1.6,.36);AT(x,horn((33,40,45,49),1.6),.42);x=W('carpas','pero');AT(x,buzz(),.18);[AT(x+i*.12,pop(),.42) for i in range(3)];lat(x+.4,e_('carpas')-x-.4,.9,.42)
 x=S['pais'];hit(x,1.6);AT(x,horn((21,28,33),1.7),.48);alarma(x,3,.15);x=W('pais','cruzaste');AT(x,harp(),.26);dd=e_('pais')-x;tic(x,int(dd/.2),.2,.26);AT(x+dd*.55,boom(),1)
 x=S['real'];AT(x,noise(.09,2000,7000),.55);AT(x,clang(),.24);AT(x+.1,bell(880),.2);x=W('real','y');dd=e_('real')-x;tic(x,int(dd*.4/.2),.2,.24);x=W('real','volvió');hit(x,1.2);AT(x,horn((33,40,45,49),1.6),.46);pub(x,1.8,.38)
 x=S['fin'];AT(x,horn((28,27),1),.3);AT(x+.5,buzz(),.12);x=W('fin','y');AT(x,pop(),.5);AT(x,boom(),.8);x=W('fin','imagínate');AT(x,whoosh(),.8);lat(x,fin_-x,.8,.35);ruge(x,fin_-x,.6)
