@@ -41,6 +41,16 @@ def ding():t=T(1.5);return sum(a*np.exp(-t*k)*np.sin(6.283*1250*r*t) for r,a,k i
 def heart():t=T(.5);x=np.exp(-t*16)*np.sin(6.283*52*t);y=np.zeros_like(x);n=int(.17*sr);y[n:]=x[:-n];return x+.7*y
 AT=lambda t,a,g:add(fx,t,a,g)
 import subprocess,re
+_RS={}
+def RS(t,n,g=.5,d=None,f=1,i=0):
+    """grabacion real de kit/real (CC0). t=momento, d=recorte en segundos, f=tono, i=desde donde"""
+    if n not in _RS:
+        r=subprocess.run(['ffmpeg','-v','error','-i',f'../kit/real/{n}.mp3','-ac','1','-ar',str(sr),'-f','f32le','-'],capture_output=True,check=True).stdout;a=np.frombuffer(r,'<f4').astype(float);k=np.argmax(abs(a)>.03*abs(a).max());a=a[max(0,k-200):];_RS[n]=a/max(1e-6,abs(a).max())
+    a=_RS[n][int(i*sr):]
+    if d:a=np.resize(a,int(d*sr)) if len(a)<d*sr and d>1 else a[:int(d*sr)]
+    a=a.copy();z=min(len(a)//3,int(.03*sr if not d or d<1 else .25*sr));a[-z:]*=np.linspace(1,0,z)
+    if f!=1:a=np.interp(np.arange(0,len(a),f),np.arange(len(a)),a)
+    add(fx,t,a,g)
 cuts=json.loads(open('cortes.json').read())
 for c in cuts[1:]:AT(c[1]-.12,whoosh(),.2)
 def coin():t=T(.5);return np.exp(-t*9)*(np.sin(6.283*1976*t)*(t<.07)+np.sin(6.283*2637*t)*(t>=.07))

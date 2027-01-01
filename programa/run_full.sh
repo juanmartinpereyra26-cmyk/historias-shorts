@@ -1,6 +1,6 @@
 #!/bin/bash
 # run_full.sh carpeta : pausa las voces propias, mezcla, renderiza, arma salida.mp4 y las reanuda
-cd /tmp/claude-0/s/179303607406/scratchpad/$1
+cd /tmp/claude-0/s/024554791946/scratchpad/$1
 V=$(pgrep -f "cola.py|cont.py"); [ -n "$V" ] && kill -STOP $V
 trap '[ -n "$V" ] && kill -CONT $V' EXIT
 rm -f salida.mp4 p[0-3].mp4
