@@ -1,5 +1,7 @@
 # Cómo se hace un Short
 
+> La guía completa y actualizada es `../BIBLIA.md`. Si algo se contradice, manda la biblia.
+
 Estilo: personajes 2D cabezones en decorados 3D, subtítulos de una palabra, voz VoxCPM2.
 **`tyson/` es la plantilla y `videos/30_tyson.mp4` el modelo a igualar: al usuario le encantó.** Para un video nuevo, copiar esa carpeta con otro nombre (el motor está en `kit/`) y seguir "La receta de Tyson", más abajo.
 

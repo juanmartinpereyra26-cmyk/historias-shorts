@@ -12,6 +12,7 @@ if [ $Q != dibujo ]; then
   [ -d voz/env ] || uv venv -q -p 3.12 voz/env
   uv pip install -q -p voz/env/bin/python voxcpm==2.0.3 torch==2.7.1 torchaudio==2.7.1 transformers==5.27.1 soundfile==0.14.0
   for f in audiovae.pth config.json model.safetensors special_tokens_map.json tokenization_voxcpm2.py tokenizer.json tokenizer_config.json; do [ -s voz/m2/$f ] || { curl -sfL --retry 6 -C - -o voz/m2/$f.part $H/openbmb/VoxCPM2/resolve/main/$f && mv voz/m2/$f.part voz/m2/$f; }; done
+  [ -d wsm/sherpa-onnx-whisper-small ] || { mkdir -p wsm; curl -sfL --retry 6 https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-whisper-small.tar.bz2 | tar xj -C wsm; }
   [ -s voz/spk.onnx ] || curl -sfL --retry 6 -o voz/spk.onnx $H/csukuangfj/speaker-embedding-models/resolve/main/wespeaker_en_voxceleb_resnet34_LM.onnx
 fi
 echo "ESPACIO LISTO en $S"
