@@ -41,6 +41,6 @@ Conector Windsor (YouTube, cuenta 271169), `youtube_upload_video` con la URL de 
 ## Gastar menos
 Respuestas y salidas cortas, sin subagentes, no releer el motor. Chat nuevo cada tanto. viral-hooks no viene instalado en un chat nuevo: ofrecer reinstalarlo.
 
-**Ponytail: apagado** (última elección del usuario). No activarlo salvo que lo pida.
+**Ponytail: usarlo siempre** (pedido del usuario, 1/1/2027): el cambio más chico que resuelva todo, sin bajar la calidad del video. Si falta: `claude plugin marketplace add DietrichGebert/ponytail && claude plugin install ponytail@ponytail`.
 
 **Graphify: usarlo en cada tarea** (pedido del usuario). Si falta: `uv tool install graphifyy && graphify install`. Al empezar, `graphify update .` (sin costo) y buscar con `graphify query "..."` o `graphify explain "..."` antes de abrir archivos. `graphify-out/` no se sube al repositorio.
