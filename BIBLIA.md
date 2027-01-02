@@ -85,6 +85,14 @@ Filtro rápido, tienen que dar sí las cuatro:
 - Mostrar y no explicar: "en la heladera… solo hay agua" gana a "eres muy pobre".
 - Nada de sangre en pantalla, ni instrucciones para dañar, ni glamour sin consecuencia.
 
+### Tres frases que enganchan (referencia que mandó el usuario, 2/1)
+Sale de un reel de Instagram sobre un video de "cómo sobrevivir a una bomba". Las cifras de ese reel las cuenta su autor, sin comprobar. Tomar la técnica, nunca sus frases, dibujos ni marca.
+1. **Al principio, negar lo que todos creen:** "No te salva un búnker". Obliga a preguntarse "¿y entonces qué?". La respuesta llega más tarde, no en la frase siguiente.
+2. **A mitad, nombrar algo sin decir qué es:** "Lo que casi nadie tiene..." y recién en la frase siguiente, "una radio". En pantalla: el hueco vacío con la forma del objeto, y después el objeto cae en su lugar.
+3. **Al final, un envío con destinatario:** nunca "compártelo"; sí "mándaselo a la persona con la que...", ligado a la historia. Va justo antes de la frase que empalma con el principio.
+
+Del dibujo: el objeto del gancho ya en movimiento en el primer cuadro, con una palabra gigante; una lista con casilleros vacíos que se van llenando; fondo oscuro con una sola luz cálida; cada escena dura 3 a 7 segundos pero siempre algo se mueve adentro.
+
 ### Prueba antes de seguir (todas tienen que dar sí)
 - [ ] Leída sola, ¿la primera frase te obliga a escuchar la segunda?
 - [ ] ¿En el segundo 3 ya hay algo moviéndose?
