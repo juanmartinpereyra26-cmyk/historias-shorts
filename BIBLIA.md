@@ -102,6 +102,18 @@ Son consejos del autor, sin datos que los prueben. Revisar las cuatro antes de g
 
 El gancho completo son 2 o 3 frases: primero el tema, después el contraste.
 
+### Lo que tienen en común los virales de historia (11 textos leídos, 2/1)
+Son pocos casos y los de 14 a 32 millones son de un canal gigante: pista, no ley. Comparados: Zack D. Films (Coliseo inundado 32 M, castigo del saco 18 M, sirvientes del faraón 14 M), un canal chico en segunda persona (hierro al rojo 510 mil, torre y espada 25-27 mil) y dos Pompeya en segunda persona (1.170 y 1.223).
+1. **Arrancan con algo físico que le pasa a un cuerpo:** "El emperador te ata alas de bambú y tienes que volar de su torre". Sin año, sin lugar, sin "¿sobrevivirías?".
+2. **Un solo objeto y una sola regla**, que se entienden sin saber historia (un saco, un hierro, una espada colgada). Los Pompeya flojos cuentan un día entero, hora por hora.
+3. **Cada frase cambia la situación** ("entonces", "pero", "hasta que"). Ninguna frase es solo un dato.
+4. **El "cómo funciona"** aparece a la mitad: el truco que nadie imagina.
+5. **Comparaciones de la casa:** "como sacar la mano por la ventanilla del auto".
+6. **Última frase: chiste seco** que da vuelta todo, sin pedir nada.
+
+Pompeya está quemado en español (39 videos en una sola búsqueda) y ya tenemos el 23: no hacer otro sin un ángulo nuevo.
+**Tema propuesto:** la batalla de condenados en el lago Fucino (año 52): saludan al emperador "los que van a morir", él contesta "o no", creen que los perdonó y se niegan a pelear (Suetonio, Claudio 21; 19.000 hombres según Tácito, Anales 12.56). La respuesta varía según los manuscritos.
+
 ### Prueba antes de seguir (todas tienen que dar sí)
 - [ ] Leída sola, ¿la primera frase te obliga a escuchar la segunda?
 - [ ] ¿En el segundo 3 ya hay algo moviéndose?
