@@ -1,5 +1,5 @@
 # Los 5 niveles de la cadena de mando. Protagonista, Lucas, hijo, misión y cifras de bajas: INVENTADOS. No es ningún ejército ni guerra real.
-# Real: escuadra de unos 9 con sargento, compañía de más de 100 con capitán, brigada de miles con coronel; los jefes escriben a las familias (army.mil y manuales);
+# Real: escuadra de unos 9 con sargento, compañía de más de 100 con capitán, brigada de miles con coronel; los jefes escriben a las familias (AR 638-8 y usar.army.mil, casualty support);
 # Stanislav Petrov, 26/9/1983: cinco misiles en pantalla, avisó falsa alarma (history.com, en.wikipedia.org/wiki/Stanislav_Petrov). Se discute cuán decisivo fue: por eso "quizás".
 T=[
 ('hook','¡Al suelo! Un segundo más, y no lo cuentas. Bienvenido al ejército: cinco niveles. Y cuanto más subes... menos duermes.'),
