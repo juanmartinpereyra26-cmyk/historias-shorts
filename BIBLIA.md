@@ -93,6 +93,15 @@ Sale de un reel de Instagram sobre un video de "cómo sobrevivir a una bomba". L
 
 Del dibujo: el objeto del gancho ya en movimiento en el primer cuadro, con una palabra gigante; una lista con casilleros vacíos que se van llenando; fondo oscuro con una sola luz cálida; cada escena dura 3 a 7 segundos pero siempre algo se mueve adentro.
 
+### Cuatro fallas que matan un gancho (video de Diego Cabrera que mandó el usuario, 2/1)
+Son consejos del autor, sin datos que los prueben. Revisar las cuatro antes de grabar la voz:
+1. **Demora:** el tema tiene que entenderse en los primeros 2 o 3 segundos, por la voz o por el dibujo. Si la frase que explica el tema es la tercera, subirla.
+2. **Confusión:** palabras de chico de 11 años. Si una frase se puede entender de dos maneras, cambiarla.
+3. **No me importa:** siempre "tú", nunca "yo", y un miedo o deseo que el espectador ya tenga.
+4. **Sin curiosidad:** mostrar la distancia entre lo que la gente cree y lo que pasó. Cada respuesta abre otra pregunta, hasta el final.
+
+El gancho completo son 2 o 3 frases: primero el tema, después el contraste.
+
 ### Prueba antes de seguir (todas tienen que dar sí)
 - [ ] Leída sola, ¿la primera frase te obliga a escuchar la segunda?
 - [ ] ¿En el segundo 3 ya hay algo moviéndose?
